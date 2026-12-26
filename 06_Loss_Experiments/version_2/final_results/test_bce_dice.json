@@ -1,0 +1,17 @@
+{
+  "loss": "bce_dice",
+  "threshold": 0.4,
+  "evaluation_platform": "Kaggle",
+  "evaluation_torch_version": "2.11.0+cu130",
+  "accuracy": 0.9892359301447868,
+  "balanced_accuracy": 0.939478042635736,
+  "precision": 0.9026255034615337,
+  "recall": 0.8840754473481456,
+  "specificity": 0.9948806379233264,
+  "f1": 0.8932541793286402,
+  "iou": 0.8070996633958697,
+  "tp": 6044781,
+  "tn": 126728218,
+  "fp": 652106,
+  "fn": 792623
+}

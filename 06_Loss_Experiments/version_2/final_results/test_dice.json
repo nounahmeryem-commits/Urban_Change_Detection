@@ -1,0 +1,17 @@
+{
+  "loss": "dice",
+  "threshold": 0.2,
+  "evaluation_platform": "Kaggle",
+  "evaluation_torch_version": "2.11.0+cu130",
+  "accuracy": 0.9890552312135696,
+  "balanced_accuracy": 0.93471233694091,
+  "precision": 0.9075533869670299,
+  "recall": 0.8742045957793338,
+  "specificity": 0.9952200781024862,
+  "f1": 0.8905669002013028,
+  "iou": 0.8027224898580122,
+  "tp": 5977290,
+  "tn": 126771456,
+  "fp": 608868,
+  "fn": 860114
+}

@@ -1,0 +1,5 @@
+loss,images,images_with_fp,total_fp
+bce,10,1,33
+bce_dice,10,1,419
+dice,10,2,949
+weighted_bce,10,1,666

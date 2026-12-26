@@ -1,0 +1,21 @@
+{
+  "loss": "bce",
+  "epochs_completed": 43,
+  "best_epoch": 40,
+  "threshold": 0.4,
+  "stop_reason": "early_stopping",
+  "val_loss": 0.022217213698240812,
+  "validation": {
+    "accuracy": 0.9914411902427673,
+    "balanced_accuracy": 0.9427838790903417,
+    "precision": 0.9047921525180251,
+    "recall": 0.8896685258647259,
+    "specificity": 0.9958992323159575,
+    "f1": 0.8971666085992528,
+    "iou": 0.8135105588884376,
+    "tp": 2505545,
+    "tn": 64028947,
+    "fp": 263649,
+    "fn": 310723
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "loss": "dice",
+  "epochs_completed": 50,
+  "best_epoch": 45,
+  "threshold": 0.2,
+  "stop_reason": "max_epochs",
+  "val_loss": 0.15347154438495636,
+  "validation": {
+    "accuracy": 0.9917091429233551,
+    "balanced_accuracy": 0.941737590204243,
+    "precision": 0.9128026134373408,
+    "recall": 0.8871875829999134,
+    "specificity": 0.9962875974085725,
+    "f1": 0.8998128389525464,
+    "iou": 0.8178725137056343,
+    "tp": 2498558,
+    "tn": 64053916,
+    "fp": 238680,
+    "fn": 317710
+  }
+}

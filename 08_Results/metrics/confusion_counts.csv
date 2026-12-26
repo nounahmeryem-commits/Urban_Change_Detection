@@ -1,0 +1,5 @@
+Model,TP,TN,FP,FN,Total_pixels,Changed_pixels,Evidence
+Optimized Combined Baseline,1412826,118754376,8625948,5424578,134217728,6837404,Manifeste test relu et métriques recalculées
+Multi-scale Feature Gradient Boosting,3928432,114208344,13171980,2908972,134217728,6837404,Manifeste test vérifié ; sélection sur validation ; test exploratoire
+Siamese CNN,4524902,125383066,1997258,2312502,134217728,6837404,CSV final relu ; concordance avec la matrice archivée
+Siamese U-Net V2 (Dice),5977290,126771456,608868,860114,134217728,6837404,Manifeste test relu ; effectifs et JSON concordants

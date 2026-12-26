@@ -1,0 +1,385 @@
+Image,TP,TN,FP,FN,Model,Actual_area_m2,Predicted_area_m2,Absolute_error_m2
+test_1.png,7213,1005048,30339,5976,Optimized Combined Baseline,3297.25,9388.0,6090.75
+test_10.png,5348,908780,38066,96382,Optimized Combined Baseline,25432.5,10853.5,14579.0
+test_100.png,3109,883758,45975,115734,Optimized Combined Baseline,29710.75,12271.0,17439.75
+test_101.png,7939,949830,49370,41437,Optimized Combined Baseline,12344.0,14327.25,1983.25
+test_102.png,70055,899303,43783,35435,Optimized Combined Baseline,26372.5,28459.5,2087.0
+test_103.png,3748,977672,52696,14460,Optimized Combined Baseline,4552.0,14111.0,9559.0
+test_104.png,16515,1002260,27267,2534,Optimized Combined Baseline,4762.25,10945.5,6183.25
+test_105.png,126,982176,13515,52759,Optimized Combined Baseline,13221.25,3410.25,9811.0
+test_106.png,2437,1014487,9909,21743,Optimized Combined Baseline,6045.0,3086.5,2958.5
+test_107.png,1053,971573,74705,1245,Optimized Combined Baseline,574.5,18939.5,18365.0
+test_108.png,0,1030828,17748,0,Optimized Combined Baseline,0.0,4437.0,4437.0
+test_109.png,1610,945471,98414,3081,Optimized Combined Baseline,1172.75,25006.0,23833.25
+test_11.png,1876,1030345,6996,9359,Optimized Combined Baseline,2808.75,2218.0,590.75
+test_110.png,4463,977746,62043,4324,Optimized Combined Baseline,2196.75,16626.5,14429.75
+test_111.png,4827,927676,89814,26259,Optimized Combined Baseline,7771.5,23660.25,15888.75
+test_112.png,2793,948283,91348,6152,Optimized Combined Baseline,2236.25,23535.25,21299.0
+test_113.png,22957,868278,124278,33063,Optimized Combined Baseline,14005.0,36808.75,22803.75
+test_114.png,10648,920338,93448,24142,Optimized Combined Baseline,8697.5,26024.0,17326.5
+test_115.png,33033,715470,152287,147786,Optimized Combined Baseline,45204.75,46330.0,1125.25
+test_116.png,11207,964086,71754,1529,Optimized Combined Baseline,3184.0,20740.25,17556.25
+test_117.png,0,1021711,26865,0,Optimized Combined Baseline,0.0,6716.25,6716.25
+test_118.png,17073,802744,96347,132412,Optimized Combined Baseline,37371.25,28355.0,9016.25
+test_119.png,18223,865174,104865,60314,Optimized Combined Baseline,19634.25,30772.0,11137.75
+test_12.png,983,916071,27453,104069,Optimized Combined Baseline,26263.0,7109.0,19154.0
+test_120.png,10662,846183,75336,116395,Optimized Combined Baseline,31764.25,21499.5,10264.75
+test_121.png,1561,989910,32633,24472,Optimized Combined Baseline,6508.25,8548.5,2040.25
+test_122.png,0,1045555,3021,0,Optimized Combined Baseline,0.0,755.25,755.25
+test_123.png,241,1038821,5870,3644,Optimized Combined Baseline,971.25,1527.75,556.5
+test_124.png,48,1021404,5530,21594,Optimized Combined Baseline,5410.5,1394.5,4016.0
+test_125.png,0,1045214,3362,0,Optimized Combined Baseline,0.0,840.5,840.5
+test_126.png,6030,967490,34443,40613,Optimized Combined Baseline,11660.75,10118.25,1542.5
+test_127.png,881,1010964,12880,23851,Optimized Combined Baseline,6183.0,3440.25,2742.75
+test_128.png,38,1037901,10144,493,Optimized Combined Baseline,132.75,2545.5,2412.75
+test_13.png,909,935860,9958,101849,Optimized Combined Baseline,25689.5,2716.75,22972.75
+test_14.png,2669,915326,19758,110823,Optimized Combined Baseline,28373.0,5606.75,22766.25
+test_15.png,4487,900771,134926,8392,Optimized Combined Baseline,3219.75,34853.25,31633.5
+test_16.png,39708,850896,137929,20043,Optimized Combined Baseline,14937.75,44409.25,29471.5
+test_17.png,5419,854772,157691,30694,Optimized Combined Baseline,9028.25,40777.5,31749.25
+test_18.png,18553,805540,173597,50886,Optimized Combined Baseline,17359.75,48037.5,30677.75
+test_19.png,17617,822906,170506,37547,Optimized Combined Baseline,13791.0,47030.75,33239.75
+test_2.png,17041,944569,53686,33280,Optimized Combined Baseline,12580.25,17681.75,5101.5
+test_20.png,50528,660758,171949,165341,Optimized Combined Baseline,53967.25,55619.25,1652.0
+test_21.png,35750,685221,205719,121886,Optimized Combined Baseline,39409.0,60367.25,20958.25
+test_22.png,13637,939706,58131,37102,Optimized Combined Baseline,12684.75,17942.0,5257.25
+test_23.png,23283,935594,48296,41403,Optimized Combined Baseline,16171.5,17894.75,1723.25
+test_24.png,13733,864113,125793,44937,Optimized Combined Baseline,14667.5,34881.5,20214.0
+test_25.png,15922,919757,84803,28094,Optimized Combined Baseline,11004.0,25181.25,14177.25
+test_26.png,13749,936429,79471,18927,Optimized Combined Baseline,8169.0,23305.0,15136.0
+test_27.png,20928,896835,84122,46691,Optimized Combined Baseline,16904.75,26262.5,9357.75
+test_28.png,18875,873166,72609,83926,Optimized Combined Baseline,25700.25,22871.0,2829.25
+test_29.png,48797,684452,221054,94273,Optimized Combined Baseline,35767.5,67462.75,31695.25
+test_3.png,3560,990732,50548,3736,Optimized Combined Baseline,1824.0,13527.0,11703.0
+test_30.png,14260,909356,76032,48928,Optimized Combined Baseline,15797.0,22573.0,6776.0
+test_31.png,19904,844871,123153,60648,Optimized Combined Baseline,20138.0,35764.25,15626.25
+test_32.png,3939,926810,105847,11980,Optimized Combined Baseline,3979.75,27446.5,23466.75
+test_33.png,21614,872054,104554,50354,Optimized Combined Baseline,17992.0,31542.0,13550.0
+test_34.png,54304,671232,237387,85653,Optimized Combined Baseline,34989.25,72922.75,37933.5
+test_35.png,48184,790207,156428,53757,Optimized Combined Baseline,25485.25,51153.0,25667.75
+test_36.png,6495,939006,93005,10070,Optimized Combined Baseline,4141.25,24875.0,20733.75
+test_37.png,18196,889725,90765,49890,Optimized Combined Baseline,17021.5,27240.25,10218.75
+test_38.png,25123,749722,160842,112889,Optimized Combined Baseline,34503.0,46491.25,11988.25
+test_39.png,9778,880822,115340,42636,Optimized Combined Baseline,13103.5,31279.5,18176.0
+test_4.png,2118,989256,47123,10079,Optimized Combined Baseline,3049.25,12310.25,9261.0
+test_40.png,3949,949437,74170,21020,Optimized Combined Baseline,6242.25,19529.75,13287.5
+test_41.png,10829,868656,43129,125962,Optimized Combined Baseline,34197.75,13489.5,20708.25
+test_42.png,6444,884451,109541,48140,Optimized Combined Baseline,13646.0,28996.25,15350.25
+test_43.png,7107,967787,47364,26318,Optimized Combined Baseline,8356.25,13617.75,5261.5
+test_44.png,7894,941690,76201,22791,Optimized Combined Baseline,7671.25,21023.75,13352.5
+test_45.png,43877,626999,158054,219646,Optimized Combined Baseline,65880.75,50482.75,15398.0
+test_46.png,24980,796465,132104,95027,Optimized Combined Baseline,30001.75,39271.0,9269.25
+test_47.png,9798,861543,108733,68502,Optimized Combined Baseline,19575.0,29632.75,10057.75
+test_48.png,339,1023807,16387,8043,Optimized Combined Baseline,2095.5,4181.5,2086.0
+test_49.png,798,891918,30092,125768,Optimized Combined Baseline,31641.5,7722.5,23919.0
+test_5.png,5361,1006354,29650,7211,Optimized Combined Baseline,3143.0,8752.75,5609.75
+test_50.png,2728,902517,82326,61005,Optimized Combined Baseline,15933.25,21263.5,5330.25
+test_51.png,40,1038765,2872,6899,Optimized Combined Baseline,1734.75,728.0,1006.75
+test_52.png,2264,968537,37826,39949,Optimized Combined Baseline,10553.25,10022.5,530.75
+test_53.png,373,1011444,25465,11294,Optimized Combined Baseline,2916.75,6459.5,3542.75
+test_54.png,15797,971420,46046,15313,Optimized Combined Baseline,7777.5,15460.75,7683.25
+test_55.png,1124,916973,15987,114492,Optimized Combined Baseline,28904.0,4277.75,24626.25
+test_56.png,2534,986764,53927,5351,Optimized Combined Baseline,1971.25,14115.25,12144.0
+test_57.png,5025,956768,72646,14137,Optimized Combined Baseline,4790.5,19417.75,14627.25
+test_58.png,67,1019798,28239,472,Optimized Combined Baseline,134.75,7076.5,6941.75
+test_59.png,0,1014317,34029,230,Optimized Combined Baseline,57.5,8507.25,8449.75
+test_6.png,943,1010456,35681,1496,Optimized Combined Baseline,609.75,9156.0,8546.25
+test_60.png,0,1020318,28258,0,Optimized Combined Baseline,0.0,7064.5,7064.5
+test_61.png,0,890683,157708,185,Optimized Combined Baseline,46.25,39427.0,39380.75
+test_62.png,0,1020012,28564,0,Optimized Combined Baseline,0.0,7141.0,7141.0
+test_63.png,0,975962,72352,262,Optimized Combined Baseline,65.5,18088.0,18022.5
+test_64.png,0,1013791,34785,0,Optimized Combined Baseline,0.0,8696.25,8696.25
+test_65.png,0,1039055,9521,0,Optimized Combined Baseline,0.0,2380.25,2380.25
+test_66.png,0,1042077,6499,0,Optimized Combined Baseline,0.0,1624.75,1624.75
+test_67.png,590,944868,51144,51974,Optimized Combined Baseline,13141.0,12933.5,207.5
+test_68.png,1013,918059,37028,92476,Optimized Combined Baseline,23372.25,9510.25,13862.0
+test_69.png,1668,858271,54791,133846,Optimized Combined Baseline,33878.5,14114.75,19763.75
+test_7.png,29958,827024,107707,83887,Optimized Combined Baseline,28461.25,34416.25,5955.0
+test_70.png,25,861078,833,186640,Optimized Combined Baseline,46666.25,214.5,46451.75
+test_71.png,49434,884701,90073,24368,Optimized Combined Baseline,18450.5,34876.75,16426.25
+test_72.png,1973,917208,33615,95780,Optimized Combined Baseline,24438.25,8897.0,15541.25
+test_73.png,820,970293,35502,41961,Optimized Combined Baseline,10695.25,9080.5,1614.75
+test_74.png,7010,883879,68520,89167,Optimized Combined Baseline,24044.25,18882.5,5161.75
+test_75.png,848,961770,10660,75298,Optimized Combined Baseline,19036.5,2877.0,16159.5
+test_76.png,5725,973897,61123,7831,Optimized Combined Baseline,3389.0,16712.0,13323.0
+test_77.png,71968,735461,155691,85456,Optimized Combined Baseline,39356.0,56914.75,17558.75
+test_78.png,4319,929204,90787,24266,Optimized Combined Baseline,7146.25,23776.5,16630.25
+test_79.png,10985,972923,46691,17977,Optimized Combined Baseline,7240.5,14419.0,7178.5
+test_8.png,25764,870765,92512,59535,Optimized Combined Baseline,21324.75,29569.0,8244.25
+test_80.png,70396,673792,165364,139024,Optimized Combined Baseline,52355.0,58940.0,6585.0
+test_81.png,1962,977018,62364,7232,Optimized Combined Baseline,2298.5,16081.5,13783.0
+test_82.png,17753,895269,99746,35808,Optimized Combined Baseline,13390.25,29374.75,15984.5
+test_83.png,4340,966884,31621,45731,Optimized Combined Baseline,12517.75,8990.25,3527.5
+test_84.png,21388,949402,48558,29228,Optimized Combined Baseline,12654.0,17486.5,4832.5
+test_85.png,9006,944325,55380,39865,Optimized Combined Baseline,12217.75,16096.5,3878.75
+test_86.png,916,1000496,45886,1278,Optimized Combined Baseline,548.5,11700.5,11152.0
+test_87.png,8555,863689,73692,102640,Optimized Combined Baseline,27798.75,20561.75,7237.0
+test_88.png,61,1026313,21690,512,Optimized Combined Baseline,143.25,5437.75,5294.5
+test_89.png,48611,913707,77145,9113,Optimized Combined Baseline,14431.0,31439.0,17008.0
+test_9.png,4890,1013442,26365,3879,Optimized Combined Baseline,2192.25,7813.75,5621.5
+test_90.png,0,1018151,30425,0,Optimized Combined Baseline,0.0,7606.25,7606.25
+test_91.png,442,998343,40630,9161,Optimized Combined Baseline,2400.75,10268.0,7867.25
+test_92.png,1051,909571,40400,97554,Optimized Combined Baseline,24651.25,10362.75,14288.5
+test_93.png,23,1028788,15119,4646,Optimized Combined Baseline,1167.25,3785.5,2618.25
+test_94.png,499,987002,61013,62,Optimized Combined Baseline,140.25,15378.0,15237.75
+test_95.png,97,1039488,8963,28,Optimized Combined Baseline,31.25,2265.0,2233.75
+test_96.png,1389,952706,94358,123,Optimized Combined Baseline,378.0,23936.75,23558.75
+test_97.png,814,1017787,29498,477,Optimized Combined Baseline,322.75,7578.0,7255.25
+test_98.png,462,1024550,23510,54,Optimized Combined Baseline,129.0,5993.0,5864.0
+test_99.png,23,1012474,35862,217,Optimized Combined Baseline,60.0,8971.25,8911.25
+test_1.png,11606,1034473,914,1583,Siamese U-Net V2 (Dice),3297.25,3130.0,167.25
+test_10.png,95597,934638,12208,6133,Siamese U-Net V2 (Dice),25432.5,26951.25,1518.75
+test_100.png,109334,923110,6623,9509,Siamese U-Net V2 (Dice),29710.75,28989.25,721.5
+test_101.png,42520,997454,1746,6856,Siamese U-Net V2 (Dice),12344.0,11066.5,1277.5
+test_102.png,95615,941499,1587,9875,Siamese U-Net V2 (Dice),26372.5,24300.5,2072.0
+test_103.png,9153,1028997,1371,9055,Siamese U-Net V2 (Dice),4552.0,2631.0,1921.0
+test_104.png,14946,1028905,622,4103,Siamese U-Net V2 (Dice),4762.25,3892.0,870.25
+test_105.png,48297,990391,5300,4588,Siamese U-Net V2 (Dice),13221.25,13399.25,178.0
+test_106.png,20529,1021986,2410,3651,Siamese U-Net V2 (Dice),6045.0,5734.75,310.25
+test_107.png,850,1046205,73,1448,Siamese U-Net V2 (Dice),574.5,230.75,343.75
+test_108.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_109.png,4141,1043681,204,550,Siamese U-Net V2 (Dice),1172.75,1086.25,86.5
+test_11.png,9348,1036363,978,1887,Siamese U-Net V2 (Dice),2808.75,2581.5,227.25
+test_110.png,6570,1039529,260,2217,Siamese U-Net V2 (Dice),2196.75,1707.5,489.25
+test_111.png,23893,1014426,3064,7193,Siamese U-Net V2 (Dice),7771.5,6739.25,1032.25
+test_112.png,5860,1039304,327,3085,Siamese U-Net V2 (Dice),2236.25,1546.75,689.5
+test_113.png,46492,985511,7045,9528,Siamese U-Net V2 (Dice),14005.0,13384.25,620.75
+test_114.png,29370,1008539,5247,5420,Siamese U-Net V2 (Dice),8697.5,8654.25,43.25
+test_115.png,162285,861277,6480,18534,Siamese U-Net V2 (Dice),45204.75,42191.25,3013.5
+test_116.png,9192,1034827,1013,3544,Siamese U-Net V2 (Dice),3184.0,2551.25,632.75
+test_117.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_118.png,137699,890631,8460,11786,Siamese U-Net V2 (Dice),37371.25,36539.75,831.5
+test_119.png,68674,964756,5283,9863,Siamese U-Net V2 (Dice),19634.25,18489.25,1145.0
+test_12.png,95007,931180,12344,10045,Siamese U-Net V2 (Dice),26263.0,26837.75,574.75
+test_120.png,118528,912468,9051,8529,Siamese U-Net V2 (Dice),31764.25,31894.75,130.5
+test_121.png,22367,1020761,1782,3666,Siamese U-Net V2 (Dice),6508.25,6037.25,471.0
+test_122.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_123.png,3684,1044347,344,201,Siamese U-Net V2 (Dice),971.25,1007.0,35.75
+test_124.png,20330,1025354,1580,1312,Siamese U-Net V2 (Dice),5410.5,5477.5,67.0
+test_125.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_126.png,41120,998933,3000,5523,Siamese U-Net V2 (Dice),11660.75,11030.0,630.75
+test_127.png,21728,1022782,1062,3004,Siamese U-Net V2 (Dice),6183.0,5697.5,485.5
+test_128.png,0,1048045,0,531,Siamese U-Net V2 (Dice),132.75,0.0,132.75
+test_13.png,89459,937516,8302,13299,Siamese U-Net V2 (Dice),25689.5,24440.25,1249.25
+test_14.png,102785,926015,9069,10707,Siamese U-Net V2 (Dice),28373.0,27963.5,409.5
+test_15.png,11125,1034694,1003,1754,Siamese U-Net V2 (Dice),3219.75,3032.0,187.75
+test_16.png,28843,988133,692,30908,Siamese U-Net V2 (Dice),14937.75,7383.75,7554.0
+test_17.png,33259,1008395,4068,2854,Siamese U-Net V2 (Dice),9028.25,9331.75,303.5
+test_18.png,59270,962292,16845,10169,Siamese U-Net V2 (Dice),17359.75,19028.75,1669.0
+test_19.png,46376,988962,4450,8788,Siamese U-Net V2 (Dice),13791.0,12706.5,1084.5
+test_2.png,46981,993250,5005,3340,Siamese U-Net V2 (Dice),12580.25,12996.5,416.25
+test_20.png,195745,814208,18499,20124,Siamese U-Net V2 (Dice),53967.25,53561.0,406.25
+test_21.png,133012,879062,11878,24624,Siamese U-Net V2 (Dice),39409.0,36222.5,3186.5
+test_22.png,40775,993378,4459,9964,Siamese U-Net V2 (Dice),12684.75,11308.5,1376.25
+test_23.png,53390,978869,5021,11296,Siamese U-Net V2 (Dice),16171.5,14602.75,1568.75
+test_24.png,52467,980845,9061,6203,Siamese U-Net V2 (Dice),14667.5,15382.0,714.5
+test_25.png,36450,999868,4692,7566,Siamese U-Net V2 (Dice),11004.0,10285.5,718.5
+test_26.png,26889,1012985,2915,5787,Siamese U-Net V2 (Dice),8169.0,7451.0,718.0
+test_27.png,60941,971173,9784,6678,Siamese U-Net V2 (Dice),16904.75,17681.25,776.5
+test_28.png,92953,930187,15588,9848,Siamese U-Net V2 (Dice),25700.25,27135.25,1435.0
+test_29.png,130930,891352,14154,12140,Siamese U-Net V2 (Dice),35767.5,36271.0,503.5
+test_3.png,6186,1040863,417,1110,Siamese U-Net V2 (Dice),1824.0,1650.75,173.25
+test_30.png,55028,978633,6755,8160,Siamese U-Net V2 (Dice),15797.0,15445.75,351.25
+test_31.png,68488,959091,8933,12064,Siamese U-Net V2 (Dice),20138.0,19355.25,782.75
+test_32.png,12354,1031110,1547,3565,Siamese U-Net V2 (Dice),3979.75,3475.25,504.5
+test_33.png,59996,971157,5451,11972,Siamese U-Net V2 (Dice),17992.0,16361.75,1630.25
+test_34.png,121331,897786,10833,18626,Siamese U-Net V2 (Dice),34989.25,33041.0,1948.25
+test_35.png,97576,934318,12317,4365,Siamese U-Net V2 (Dice),25485.25,27473.25,1988.0
+test_36.png,15798,1029748,2263,767,Siamese U-Net V2 (Dice),4141.25,4515.25,374.0
+test_37.png,63139,965752,14738,4947,Siamese U-Net V2 (Dice),17021.5,19469.25,2447.75
+test_38.png,131273,893351,17213,6739,Siamese U-Net V2 (Dice),34503.0,37121.5,2618.5
+test_39.png,47142,986969,9193,5272,Siamese U-Net V2 (Dice),13103.5,14083.75,980.25
+test_4.png,10673,1035589,790,1524,Siamese U-Net V2 (Dice),3049.25,2865.75,183.5
+test_40.png,23785,1021176,2431,1184,Siamese U-Net V2 (Dice),6242.25,6554.0,311.75
+test_41.png,124061,900314,11471,12730,Siamese U-Net V2 (Dice),34197.75,33883.0,314.75
+test_42.png,51842,987254,6738,2742,Siamese U-Net V2 (Dice),13646.0,14645.0,999.0
+test_43.png,29253,1009997,5154,4172,Siamese U-Net V2 (Dice),8356.25,8601.75,245.5
+test_44.png,28694,1014422,3469,1991,Siamese U-Net V2 (Dice),7671.25,8040.75,369.5
+test_45.png,248858,745642,39411,14665,Siamese U-Net V2 (Dice),65880.75,72067.25,6186.5
+test_46.png,111566,916765,11804,8441,Siamese U-Net V2 (Dice),30001.75,30842.5,840.75
+test_47.png,72619,960767,9509,5681,Siamese U-Net V2 (Dice),19575.0,20532.0,957.0
+test_48.png,7008,1039133,1061,1374,Siamese U-Net V2 (Dice),2095.5,2017.25,78.25
+test_49.png,116255,913778,8232,10311,Siamese U-Net V2 (Dice),31641.5,31121.75,519.75
+test_5.png,11529,1035032,972,1043,Siamese U-Net V2 (Dice),3143.0,3125.25,17.75
+test_50.png,59191,979458,5385,4542,Siamese U-Net V2 (Dice),15933.25,16144.0,210.75
+test_51.png,6431,1040133,1504,508,Siamese U-Net V2 (Dice),1734.75,1983.75,249.0
+test_52.png,38397,1004463,1900,3816,Siamese U-Net V2 (Dice),10553.25,10074.25,479.0
+test_53.png,10642,1036518,391,1025,Siamese U-Net V2 (Dice),2916.75,2758.25,158.5
+test_54.png,27014,1016305,1161,4096,Siamese U-Net V2 (Dice),7777.5,7043.75,733.75
+test_55.png,106359,924411,8549,9257,Siamese U-Net V2 (Dice),28904.0,28727.0,177.0
+test_56.png,6900,1040301,390,985,Siamese U-Net V2 (Dice),1971.25,1822.5,148.75
+test_57.png,17012,1027370,2044,2150,Siamese U-Net V2 (Dice),4790.5,4764.0,26.5
+test_58.png,510,1047202,835,29,Siamese U-Net V2 (Dice),134.75,336.25,201.5
+test_59.png,0,1048346,0,230,Siamese U-Net V2 (Dice),57.5,0.0,57.5
+test_6.png,898,1046028,109,1541,Siamese U-Net V2 (Dice),609.75,251.75,358.0
+test_60.png,0,1048490,86,0,Siamese U-Net V2 (Dice),0.0,21.5,21.5
+test_61.png,0,1048391,0,185,Siamese U-Net V2 (Dice),46.25,0.0,46.25
+test_62.png,0,1047713,863,0,Siamese U-Net V2 (Dice),0.0,215.75,215.75
+test_63.png,0,1048314,0,262,Siamese U-Net V2 (Dice),65.5,0.0,65.5
+test_64.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_65.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_66.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_67.png,49451,989047,6965,3113,Siamese U-Net V2 (Dice),13141.0,14104.0,963.0
+test_68.png,90787,945624,9463,2702,Siamese U-Net V2 (Dice),23372.25,25062.5,1690.25
+test_69.png,131096,900676,12386,4418,Siamese U-Net V2 (Dice),33878.5,35870.5,1992.0
+test_7.png,106111,921793,12938,7734,Siamese U-Net V2 (Dice),28461.25,29762.25,1301.0
+test_70.png,179227,844014,17897,7438,Siamese U-Net V2 (Dice),46666.25,49281.0,2614.75
+test_71.png,61761,971889,2885,12041,Siamese U-Net V2 (Dice),18450.5,16161.5,2289.0
+test_72.png,93091,936366,14457,4662,Siamese U-Net V2 (Dice),24438.25,26887.0,2448.75
+test_73.png,41188,1002465,3330,1593,Siamese U-Net V2 (Dice),10695.25,11129.5,434.25
+test_74.png,91308,944460,7939,4869,Siamese U-Net V2 (Dice),24044.25,24811.75,767.5
+test_75.png,66884,965995,6435,9262,Siamese U-Net V2 (Dice),19036.5,18329.75,706.75
+test_76.png,10630,1033334,1686,2926,Siamese U-Net V2 (Dice),3389.0,3079.0,310.0
+test_77.png,97581,887228,3924,59843,Siamese U-Net V2 (Dice),39356.0,25376.25,13979.75
+test_78.png,26231,1019300,691,2354,Siamese U-Net V2 (Dice),7146.25,6730.5,415.75
+test_79.png,14897,1019125,489,14065,Siamese U-Net V2 (Dice),7240.5,3846.5,3394.0
+test_8.png,77538,956928,6349,7761,Siamese U-Net V2 (Dice),21324.75,20971.75,353.0
+test_80.png,158895,828230,10926,50525,Siamese U-Net V2 (Dice),52355.0,42455.25,9899.75
+test_81.png,5767,1038157,1225,3427,Siamese U-Net V2 (Dice),2298.5,1748.0,550.5
+test_82.png,11659,993633,1382,41902,Siamese U-Net V2 (Dice),13390.25,3260.25,10130.0
+test_83.png,41098,995139,3366,8973,Siamese U-Net V2 (Dice),12517.75,11116.0,1401.75
+test_84.png,40807,992670,5290,9809,Siamese U-Net V2 (Dice),12654.0,11524.25,1129.75
+test_85.png,42969,995608,4097,5902,Siamese U-Net V2 (Dice),12217.75,11766.5,451.25
+test_86.png,1707,1044761,1621,487,Siamese U-Net V2 (Dice),548.5,832.0,283.5
+test_87.png,93423,932415,4966,17772,Siamese U-Net V2 (Dice),27798.75,24597.25,3201.5
+test_88.png,0,1047731,272,573,Siamese U-Net V2 (Dice),143.25,68.0,75.25
+test_89.png,27059,990751,101,30665,Siamese U-Net V2 (Dice),14431.0,6790.0,7641.0
+test_9.png,6921,1038941,866,1848,Siamese U-Net V2 (Dice),2192.25,1946.75,245.5
+test_90.png,0,1048576,0,0,Siamese U-Net V2 (Dice),0.0,0.0,0.0
+test_91.png,7784,1038583,390,1819,Siamese U-Net V2 (Dice),2400.75,2043.5,357.25
+test_92.png,90013,944267,5704,8592,Siamese U-Net V2 (Dice),24651.25,23929.25,722.0
+test_93.png,4143,1043506,401,526,Siamese U-Net V2 (Dice),1167.25,1136.0,31.25
+test_94.png,0,1048015,0,561,Siamese U-Net V2 (Dice),140.25,0.0,140.25
+test_95.png,0,1048451,0,125,Siamese U-Net V2 (Dice),31.25,0.0,31.25
+test_96.png,1425,1046897,167,87,Siamese U-Net V2 (Dice),378.0,398.0,20.0
+test_97.png,1170,1047061,224,121,Siamese U-Net V2 (Dice),322.75,348.5,25.75
+test_98.png,476,1048055,5,40,Siamese U-Net V2 (Dice),129.0,120.25,8.75
+test_99.png,0,1048087,249,240,Siamese U-Net V2 (Dice),60.0,62.25,2.25
+test_1.png,8684,1002152,33235,4505,Multi-scale Feature Gradient Boosting,3297.25,10479.75,7182.5
+test_10.png,62942,860688,86158,38788,Multi-scale Feature Gradient Boosting,25432.5,37275.0,11842.5
+test_100.png,71559,764093,165640,47284,Multi-scale Feature Gradient Boosting,29710.75,59299.75,29589.0
+test_101.png,29077,831911,167289,20299,Multi-scale Feature Gradient Boosting,12344.0,49091.5,36747.5
+test_102.png,80015,858871,84215,25475,Multi-scale Feature Gradient Boosting,26372.5,41057.5,14685.0
+test_103.png,8141,918271,112097,10067,Multi-scale Feature Gradient Boosting,4552.0,30059.5,25507.5
+test_104.png,18633,834336,195191,416,Multi-scale Feature Gradient Boosting,4762.25,53456.0,48693.75
+test_105.png,38993,820273,175418,13892,Multi-scale Feature Gradient Boosting,13221.25,53602.75,40381.5
+test_106.png,16001,982348,42048,8179,Multi-scale Feature Gradient Boosting,6045.0,14512.25,8467.25
+test_107.png,1471,934250,112028,827,Multi-scale Feature Gradient Boosting,574.5,28374.75,27800.25
+test_108.png,0,1019028,29548,0,Multi-scale Feature Gradient Boosting,0.0,7387.0,7387.0
+test_109.png,3130,960109,83776,1561,Multi-scale Feature Gradient Boosting,1172.75,21726.5,20553.75
+test_11.png,5855,1022947,14394,5380,Multi-scale Feature Gradient Boosting,2808.75,5062.25,2253.5
+test_110.png,7728,861743,178046,1059,Multi-scale Feature Gradient Boosting,2196.75,46443.5,44246.75
+test_111.png,15910,860896,156594,15176,Multi-scale Feature Gradient Boosting,7771.5,43126.0,35354.5
+test_112.png,5629,998332,41299,3316,Multi-scale Feature Gradient Boosting,2236.25,11732.0,9495.75
+test_113.png,33595,889754,102802,22425,Multi-scale Feature Gradient Boosting,14005.0,34099.25,20094.25
+test_114.png,18372,927972,85814,16418,Multi-scale Feature Gradient Boosting,8697.5,26046.5,17349.0
+test_115.png,150410,529905,337852,30409,Multi-scale Feature Gradient Boosting,45204.75,122065.5,76860.75
+test_116.png,11498,980021,55819,1238,Multi-scale Feature Gradient Boosting,3184.0,16829.25,13645.25
+test_117.png,0,1002221,46355,0,Multi-scale Feature Gradient Boosting,0.0,11588.75,11588.75
+test_118.png,70722,725102,173989,78763,Multi-scale Feature Gradient Boosting,37371.25,61177.75,23806.5
+test_119.png,63678,810087,159952,14859,Multi-scale Feature Gradient Boosting,19634.25,55907.5,36273.25
+test_12.png,45298,851434,92090,59754,Multi-scale Feature Gradient Boosting,26263.0,34347.0,8084.0
+test_120.png,99684,692007,229512,27373,Multi-scale Feature Gradient Boosting,31764.25,82299.0,50534.75
+test_121.png,15503,980543,42000,10530,Multi-scale Feature Gradient Boosting,6508.25,14375.75,7867.5
+test_122.png,0,1047561,1015,0,Multi-scale Feature Gradient Boosting,0.0,253.75,253.75
+test_123.png,3885,1029925,14766,0,Multi-scale Feature Gradient Boosting,971.25,4662.75,3691.5
+test_124.png,21006,942778,84156,636,Multi-scale Feature Gradient Boosting,5410.5,26290.5,20880.0
+test_125.png,0,1047083,1493,0,Multi-scale Feature Gradient Boosting,0.0,373.25,373.25
+test_126.png,23274,943579,58354,23369,Multi-scale Feature Gradient Boosting,11660.75,20407.0,8746.25
+test_127.png,18276,957516,66328,6456,Multi-scale Feature Gradient Boosting,6183.0,21151.0,14968.0
+test_128.png,43,1025704,22341,488,Multi-scale Feature Gradient Boosting,132.75,5596.0,5463.25
+test_13.png,40202,882962,62856,62556,Multi-scale Feature Gradient Boosting,25689.5,25764.5,75.0
+test_14.png,67440,896597,38487,46052,Multi-scale Feature Gradient Boosting,28373.0,26481.75,1891.25
+test_15.png,8503,900928,134769,4376,Multi-scale Feature Gradient Boosting,3219.75,35818.0,32598.25
+test_16.png,41717,748621,240204,18034,Multi-scale Feature Gradient Boosting,14937.75,70480.25,55542.5
+test_17.png,22700,782939,229524,13413,Multi-scale Feature Gradient Boosting,9028.25,63056.0,54027.75
+test_18.png,36664,817439,161698,32775,Multi-scale Feature Gradient Boosting,17359.75,49590.5,32230.75
+test_19.png,14856,912895,80517,40308,Multi-scale Feature Gradient Boosting,13791.0,23843.25,10052.25
+test_2.png,32607,934812,63443,17714,Multi-scale Feature Gradient Boosting,12580.25,24012.5,11432.25
+test_20.png,39919,759023,73684,175950,Multi-scale Feature Gradient Boosting,53967.25,28400.75,25566.5
+test_21.png,35347,835073,55867,122289,Multi-scale Feature Gradient Boosting,39409.0,22803.5,16605.5
+test_22.png,15523,985396,12441,35216,Multi-scale Feature Gradient Boosting,12684.75,6991.0,5693.75
+test_23.png,38032,947840,36050,26654,Multi-scale Feature Gradient Boosting,16171.5,18520.5,2349.0
+test_24.png,23861,915315,74591,34809,Multi-scale Feature Gradient Boosting,14667.5,24613.0,9945.5
+test_25.png,25816,955316,49244,18200,Multi-scale Feature Gradient Boosting,11004.0,18765.0,7761.0
+test_26.png,14209,988978,26922,18467,Multi-scale Feature Gradient Boosting,8169.0,10282.75,2113.75
+test_27.png,22636,944030,36927,44983,Multi-scale Feature Gradient Boosting,16904.75,14890.75,2014.0
+test_28.png,19515,911461,34314,83286,Multi-scale Feature Gradient Boosting,25700.25,13457.25,12243.0
+test_29.png,58787,856239,49267,84283,Multi-scale Feature Gradient Boosting,35767.5,27013.5,8754.0
+test_3.png,6716,993887,47393,580,Multi-scale Feature Gradient Boosting,1824.0,13527.25,11703.25
+test_30.png,31683,908338,77050,31505,Multi-scale Feature Gradient Boosting,15797.0,27183.25,11386.25
+test_31.png,23313,915578,52446,57239,Multi-scale Feature Gradient Boosting,20138.0,18939.75,1198.25
+test_32.png,10187,948810,83847,5732,Multi-scale Feature Gradient Boosting,3979.75,23508.5,19528.75
+test_33.png,37826,823089,153519,34142,Multi-scale Feature Gradient Boosting,17992.0,47836.25,29844.25
+test_34.png,80396,748602,160017,59561,Multi-scale Feature Gradient Boosting,34989.25,60103.25,25114.0
+test_35.png,80904,675323,271312,21037,Multi-scale Feature Gradient Boosting,25485.25,88054.0,62568.75
+test_36.png,14437,933232,98779,2128,Multi-scale Feature Gradient Boosting,4141.25,28304.0,24162.75
+test_37.png,45549,824118,156372,22537,Multi-scale Feature Gradient Boosting,17021.5,50480.25,33458.75
+test_38.png,75346,661799,248765,62666,Multi-scale Feature Gradient Boosting,34503.0,81027.75,46524.75
+test_39.png,17459,817352,178810,34955,Multi-scale Feature Gradient Boosting,13103.5,49067.25,35963.75
+test_4.png,8687,996235,40144,3510,Multi-scale Feature Gradient Boosting,3049.25,12207.75,9158.5
+test_40.png,7982,962319,61288,16987,Multi-scale Feature Gradient Boosting,6242.25,17317.5,11075.25
+test_41.png,76541,602380,309405,60250,Multi-scale Feature Gradient Boosting,34197.75,96486.5,62288.75
+test_42.png,32006,813576,180416,22578,Multi-scale Feature Gradient Boosting,13646.0,53105.5,39459.5
+test_43.png,19593,909189,105962,13832,Multi-scale Feature Gradient Boosting,8356.25,31388.75,23032.5
+test_44.png,26048,935512,82379,4637,Multi-scale Feature Gradient Boosting,7671.25,27106.75,19435.5
+test_45.png,95712,485474,299579,167811,Multi-scale Feature Gradient Boosting,65880.75,98822.75,32942.0
+test_46.png,51539,788370,140199,68468,Multi-scale Feature Gradient Boosting,30001.75,47934.5,17932.75
+test_47.png,61979,747300,222976,16321,Multi-scale Feature Gradient Boosting,19575.0,71238.75,51663.75
+test_48.png,4287,1004971,35223,4095,Multi-scale Feature Gradient Boosting,2095.5,9877.5,7782.0
+test_49.png,79130,693077,228933,47436,Multi-scale Feature Gradient Boosting,31641.5,77015.75,45374.25
+test_5.png,5682,1004601,31403,6890,Multi-scale Feature Gradient Boosting,3143.0,9271.25,6128.25
+test_50.png,41991,784901,199942,21742,Multi-scale Feature Gradient Boosting,15933.25,60483.25,44550.0
+test_51.png,6799,981441,60196,140,Multi-scale Feature Gradient Boosting,1734.75,16748.75,15014.0
+test_52.png,29425,887439,118924,12788,Multi-scale Feature Gradient Boosting,10553.25,37087.25,26534.0
+test_53.png,3596,947520,89389,8071,Multi-scale Feature Gradient Boosting,2916.75,23246.25,20329.5
+test_54.png,29535,839290,178176,1575,Multi-scale Feature Gradient Boosting,7777.5,51927.75,44150.25
+test_55.png,72658,758583,174377,42958,Multi-scale Feature Gradient Boosting,28904.0,61758.75,32854.75
+test_56.png,7617,980381,60310,268,Multi-scale Feature Gradient Boosting,1971.25,16981.75,15010.5
+test_57.png,15674,913898,115516,3488,Multi-scale Feature Gradient Boosting,4790.5,32797.5,28007.0
+test_58.png,539,1027878,20159,0,Multi-scale Feature Gradient Boosting,134.75,5174.5,5039.75
+test_59.png,0,1011600,36746,230,Multi-scale Feature Gradient Boosting,57.5,9186.5,9129.0
+test_6.png,1140,1032238,13899,1299,Multi-scale Feature Gradient Boosting,609.75,3759.75,3150.0
+test_60.png,0,1040543,8033,0,Multi-scale Feature Gradient Boosting,0.0,2008.25,2008.25
+test_61.png,0,1035634,12757,185,Multi-scale Feature Gradient Boosting,46.25,3189.25,3143.0
+test_62.png,0,1025311,23265,0,Multi-scale Feature Gradient Boosting,0.0,5816.25,5816.25
+test_63.png,29,999028,49286,233,Multi-scale Feature Gradient Boosting,65.5,12328.75,12263.25
+test_64.png,0,1001070,47506,0,Multi-scale Feature Gradient Boosting,0.0,11876.5,11876.5
+test_65.png,0,1039328,9248,0,Multi-scale Feature Gradient Boosting,0.0,2312.0,2312.0
+test_66.png,0,1022394,26182,0,Multi-scale Feature Gradient Boosting,0.0,6545.5,6545.5
+test_67.png,50753,749032,246980,1811,Multi-scale Feature Gradient Boosting,13141.0,74433.25,61292.25
+test_68.png,50895,734315,220772,42594,Multi-scale Feature Gradient Boosting,23372.25,67916.75,44544.5
+test_69.png,117129,592698,320364,18385,Multi-scale Feature Gradient Boosting,33878.5,109373.25,75494.75
+test_7.png,72173,801574,133157,41672,Multi-scale Feature Gradient Boosting,28461.25,51332.5,22871.25
+test_70.png,126269,534856,327055,60396,Multi-scale Feature Gradient Boosting,46666.25,113331.0,66664.75
+test_71.png,56387,865770,109004,17415,Multi-scale Feature Gradient Boosting,18450.5,41347.75,22897.25
+test_72.png,84036,658860,291963,13717,Multi-scale Feature Gradient Boosting,24438.25,93999.75,69561.5
+test_73.png,39175,878419,127376,3606,Multi-scale Feature Gradient Boosting,10695.25,41637.75,30942.5
+test_74.png,58199,873487,78912,37978,Multi-scale Feature Gradient Boosting,24044.25,34277.75,10233.5
+test_75.png,11799,861323,111107,64347,Multi-scale Feature Gradient Boosting,19036.5,30726.5,11690.0
+test_76.png,10644,976204,58816,2912,Multi-scale Feature Gradient Boosting,3389.0,17365.0,13976.0
+test_77.png,103381,706491,184661,54043,Multi-scale Feature Gradient Boosting,39356.0,72010.5,32654.5
+test_78.png,21102,951853,68138,7483,Multi-scale Feature Gradient Boosting,7146.25,22310.0,15163.75
+test_79.png,20535,992298,27316,8427,Multi-scale Feature Gradient Boosting,7240.5,11962.75,4722.25
+test_8.png,37204,900363,62914,48095,Multi-scale Feature Gradient Boosting,21324.75,25029.5,3704.75
+test_80.png,178781,604228,234928,30639,Multi-scale Feature Gradient Boosting,52355.0,103427.25,51072.25
+test_81.png,5276,966795,72587,3918,Multi-scale Feature Gradient Boosting,2298.5,19465.75,17167.25
+test_82.png,23023,944571,50444,30538,Multi-scale Feature Gradient Boosting,13390.25,18366.75,4976.5
+test_83.png,47040,909633,88872,3031,Multi-scale Feature Gradient Boosting,12517.75,33978.0,21460.25
+test_84.png,48240,881147,116813,2376,Multi-scale Feature Gradient Boosting,12654.0,41263.25,28609.25
+test_85.png,30530,907034,92671,18341,Multi-scale Feature Gradient Boosting,12217.75,30800.25,18582.5
+test_86.png,1605,977068,69314,589,Multi-scale Feature Gradient Boosting,548.5,17729.75,17181.25
+test_87.png,32955,848045,89336,78240,Multi-scale Feature Gradient Boosting,27798.75,30572.75,2774.0
+test_88.png,430,1004118,43885,143,Multi-scale Feature Gradient Boosting,143.25,11078.75,10935.5
+test_89.png,51151,896160,94692,6573,Multi-scale Feature Gradient Boosting,14431.0,36460.75,22029.75
+test_9.png,6836,1011217,28590,1933,Multi-scale Feature Gradient Boosting,2192.25,8856.5,6664.25
+test_90.png,0,892230,156346,0,Multi-scale Feature Gradient Boosting,0.0,39086.5,39086.5
+test_91.png,4040,1005010,33963,5563,Multi-scale Feature Gradient Boosting,2400.75,9500.75,7100.0
+test_92.png,24062,846193,103778,74543,Multi-scale Feature Gradient Boosting,24651.25,31960.0,7308.75
+test_93.png,1267,1017880,26027,3402,Multi-scale Feature Gradient Boosting,1167.25,6823.5,5656.25
+test_94.png,561,963669,84346,0,Multi-scale Feature Gradient Boosting,140.25,21226.75,21086.5
+test_95.png,125,1024840,23611,0,Multi-scale Feature Gradient Boosting,31.25,5934.0,5902.75
+test_96.png,1512,968825,78239,0,Multi-scale Feature Gradient Boosting,378.0,19937.75,19559.75
+test_97.png,1282,1020010,27275,9,Multi-scale Feature Gradient Boosting,322.75,7139.25,6816.5
+test_98.png,516,1004249,43811,0,Multi-scale Feature Gradient Boosting,129.0,11081.75,10952.75
+test_99.png,168,1026966,21370,72,Multi-scale Feature Gradient Boosting,60.0,5384.5,5324.5

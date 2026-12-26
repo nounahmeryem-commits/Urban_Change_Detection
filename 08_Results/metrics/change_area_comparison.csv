@@ -1,0 +1,5 @@
+Model,Evidence,Actual_area_m2,Predicted_area_m2,Area_error_m2,Relative_error_pct
+Optimized Combined Baseline,Manifeste test relu et métriques recalculées,1709351.0,2509693.5,800342.5,46.821425207578784
+Multi-scale Feature Gradient Boosting,Manifeste test vérifié ; sélection sur validation ; test exploratoire,1709351.0,4275103.0,2565752.0,150.10094474452583
+Siamese CNN,CSV final relu ; concordance avec la matrice archivée,1709351.0,1630540.0,-78811.0,-4.610580272863794
+Siamese U-Net V2 (Dice),Manifeste test relu ; effectifs et JSON concordants,1709351.0,1646539.5,-62811.5,-3.6745817564678056

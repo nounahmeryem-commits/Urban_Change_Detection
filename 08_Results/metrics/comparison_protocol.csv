@@ -1,0 +1,5 @@
+Model,Source,Status,Split,Reference
+Optimized Combined Baseline,03_Baseline/03_Baseline/best_baseline.json ; 03_Baseline/08_Results/predictions/baseline/test_prediction_manifest.csv,Manifeste test relu et métriques recalculées,test exploratoire,128 scènes ; comparaison annotations par scène dans archive
+Multi-scale Feature Gradient Boosting,03_Baseline/03_Baseline/comparison_six_methods.csv,Manifeste test vérifié ; sélection sur validation ; test exploratoire,test,Métriques publiées ; compatibilité algébrique = True
+Siamese CNN,04_Siamese_CNN/04_Siamese_CNN/evaluation_results/metrics/test_metrics_seed_42.csv ; 03_evaluation.ipynb,CSV final relu ; concordance avec la matrice archivée,test,"Seed 42 / 0,30 ; totaux concordants"
+Siamese U-Net V2 (Dice),06_Loss_Experiments/version_2/final_results/comparison_validation.csv ; test_per_image_all.csv ; test_dice.json,Manifeste test relu ; effectifs et JSON concordants,test,"Dice / 0,20 ; sélection validation"

@@ -1,0 +1,638 @@
+split,file,mode,unique_values,binary
+train,train_1.png,L,"[0, 255]",True
+train,train_10.png,L,"[0, 255]",True
+train,train_100.png,L,"[0, 255]",True
+train,train_101.png,L,"[0, 255]",True
+train,train_102.png,L,"[0, 255]",True
+train,train_103.png,L,"[0, 255]",True
+train,train_104.png,L,"[0, 255]",True
+train,train_105.png,L,"[0, 255]",True
+train,train_106.png,L,"[0, 255]",True
+train,train_107.png,L,"[0, 255]",True
+train,train_108.png,L,"[0, 255]",True
+train,train_109.png,L,"[0, 255]",True
+train,train_11.png,L,"[0, 255]",True
+train,train_110.png,L,"[0, 255]",True
+train,train_111.png,L,"[0, 255]",True
+train,train_112.png,L,"[0, 255]",True
+train,train_113.png,L,"[0, 255]",True
+train,train_114.png,L,"[0, 255]",True
+train,train_115.png,L,"[0, 255]",True
+train,train_116.png,L,"[0, 255]",True
+train,train_117.png,L,"[0, 255]",True
+train,train_118.png,L,"[0, 255]",True
+train,train_119.png,L,"[0, 255]",True
+train,train_12.png,L,"[0, 255]",True
+train,train_120.png,L,"[0, 255]",True
+train,train_121.png,L,"[0, 255]",True
+train,train_122.png,L,"[0, 255]",True
+train,train_123.png,L,"[0, 255]",True
+train,train_124.png,L,"[0, 255]",True
+train,train_125.png,L,"[0, 255]",True
+train,train_126.png,L,"[0, 255]",True
+train,train_127.png,L,"[0, 255]",True
+train,train_128.png,L,"[0, 255]",True
+train,train_129.png,L,"[0, 255]",True
+train,train_13.png,L,"[0, 255]",True
+train,train_130.png,L,"[0, 255]",True
+train,train_131.png,L,"[0, 255]",True
+train,train_132.png,L,"[0, 255]",True
+train,train_133.png,L,"[0, 255]",True
+train,train_134.png,L,"[0, 255]",True
+train,train_135.png,L,"[0, 255]",True
+train,train_136.png,L,"[0, 255]",True
+train,train_137.png,L,"[0, 255]",True
+train,train_138.png,L,"[0, 255]",True
+train,train_139.png,L,"[0, 255]",True
+train,train_14.png,L,"[0, 255]",True
+train,train_140.png,L,"[0, 255]",True
+train,train_141.png,L,"[0, 255]",True
+train,train_142.png,L,"[0, 255]",True
+train,train_143.png,L,"[0, 255]",True
+train,train_144.png,L,"[0, 255]",True
+train,train_145.png,L,"[0, 255]",True
+train,train_146.png,L,"[0, 255]",True
+train,train_147.png,L,"[0, 255]",True
+train,train_148.png,L,"[0, 255]",True
+train,train_149.png,L,"[0, 255]",True
+train,train_15.png,L,"[0, 255]",True
+train,train_150.png,L,"[0, 255]",True
+train,train_151.png,L,"[0, 255]",True
+train,train_152.png,L,"[0, 255]",True
+train,train_153.png,L,"[0, 255]",True
+train,train_154.png,L,"[0, 255]",True
+train,train_155.png,L,"[0, 255]",True
+train,train_156.png,L,"[0, 255]",True
+train,train_157.png,L,"[0, 255]",True
+train,train_158.png,L,"[0, 255]",True
+train,train_159.png,L,"[0, 255]",True
+train,train_16.png,L,"[0, 255]",True
+train,train_160.png,L,"[0, 255]",True
+train,train_161.png,L,"[0, 255]",True
+train,train_162.png,L,"[0, 255]",True
+train,train_163.png,L,"[0, 255]",True
+train,train_164.png,L,"[0, 255]",True
+train,train_165.png,L,"[0, 255]",True
+train,train_166.png,L,"[0, 255]",True
+train,train_167.png,L,"[0, 255]",True
+train,train_168.png,L,"[0, 255]",True
+train,train_169.png,L,"[0, 255]",True
+train,train_17.png,L,"[0, 255]",True
+train,train_170.png,L,"[0, 255]",True
+train,train_171.png,L,"[0, 255]",True
+train,train_172.png,L,"[0, 255]",True
+train,train_173.png,L,"[0, 255]",True
+train,train_174.png,L,"[0, 255]",True
+train,train_175.png,L,"[0, 255]",True
+train,train_176.png,L,"[0, 255]",True
+train,train_177.png,L,"[0, 255]",True
+train,train_178.png,L,"[0, 255]",True
+train,train_179.png,L,"[0, 255]",True
+train,train_18.png,L,"[0, 254, 255]",False
+train,train_180.png,L,"[0, 255]",True
+train,train_181.png,L,"[0, 255]",True
+train,train_182.png,L,"[0, 255]",True
+train,train_183.png,L,[0],True
+train,train_184.png,L,"[0, 255]",True
+train,train_185.png,L,"[0, 255]",True
+train,train_186.png,L,"[0, 255]",True
+train,train_187.png,L,"[0, 255]",True
+train,train_188.png,L,"[0, 255]",True
+train,train_189.png,L,"[0, 255]",True
+train,train_19.png,L,"[0, 255]",True
+train,train_190.png,L,"[0, 255]",True
+train,train_191.png,L,"[0, 255]",True
+train,train_192.png,L,[0],True
+train,train_193.png,L,"[0, 255]",True
+train,train_194.png,L,"[0, 255]",True
+train,train_195.png,L,[0],True
+train,train_196.png,L,[0],True
+train,train_197.png,L,[0],True
+train,train_198.png,L,[0],True
+train,train_199.png,L,"[0, 255]",True
+train,train_2.png,L,"[0, 255]",True
+train,train_20.png,L,"[0, 255]",True
+train,train_200.png,L,"[0, 255]",True
+train,train_201.png,L,"[0, 255]",True
+train,train_202.png,L,"[0, 255]",True
+train,train_203.png,L,"[0, 255]",True
+train,train_204.png,L,[0],True
+train,train_205.png,L,[0],True
+train,train_206.png,L,[0],True
+train,train_207.png,L,"[0, 255]",True
+train,train_208.png,L,"[0, 255]",True
+train,train_209.png,L,"[0, 255]",True
+train,train_21.png,L,"[0, 255]",True
+train,train_210.png,L,"[0, 255]",True
+train,train_211.png,L,"[0, 255]",True
+train,train_212.png,L,[0],True
+train,train_213.png,L,[0],True
+train,train_214.png,L,[0],True
+train,train_215.png,L,"[0, 255]",True
+train,train_216.png,L,"[0, 255]",True
+train,train_217.png,L,[0],True
+train,train_218.png,L,[0],True
+train,train_219.png,L,[0],True
+train,train_22.png,L,"[0, 254, 255]",False
+train,train_220.png,L,"[0, 255]",True
+train,train_221.png,L,[0],True
+train,train_222.png,L,"[0, 255]",True
+train,train_223.png,L,"[0, 255]",True
+train,train_224.png,L,"[0, 255]",True
+train,train_225.png,L,"[0, 255]",True
+train,train_226.png,L,"[0, 255]",True
+train,train_227.png,L,"[0, 156, 255]",False
+train,train_228.png,L,"[0, 156, 255]",False
+train,train_229.png,L,"[0, 156, 255]",False
+train,train_23.png,L,"[0, 255]",True
+train,train_230.png,L,"[0, 156, 255]",False
+train,train_231.png,L,"[0, 255]",True
+train,train_232.png,L,"[0, 255]",True
+train,train_233.png,L,"[0, 156, 255]",False
+train,train_234.png,L,"[0, 156, 255]",False
+train,train_235.png,L,"[0, 156, 255]",False
+train,train_236.png,L,"[0, 255]",True
+train,train_237.png,L,"[0, 156, 255]",False
+train,train_238.png,L,"[0, 255]",True
+train,train_239.png,L,"[0, 255]",True
+train,train_24.png,L,"[0, 255]",True
+train,train_240.png,L,"[0, 255]",True
+train,train_241.png,L,"[0, 156, 255]",False
+train,train_242.png,L,"[0, 156, 255]",False
+train,train_243.png,L,"[0, 156, 255]",False
+train,train_244.png,L,"[0, 255]",True
+train,train_245.png,L,"[0, 156, 255]",False
+train,train_246.png,L,"[0, 156, 255]",False
+train,train_247.png,L,"[0, 156, 255]",False
+train,train_248.png,L,"[0, 156, 255]",False
+train,train_249.png,L,"[0, 156, 255]",False
+train,train_25.png,L,"[0, 255]",True
+train,train_250.png,L,"[0, 255]",True
+train,train_251.png,L,[0],True
+train,train_252.png,L,"[0, 255]",True
+train,train_253.png,L,"[0, 255]",True
+train,train_254.png,L,"[0, 255]",True
+train,train_255.png,L,"[0, 255]",True
+train,train_256.png,L,"[0, 255]",True
+train,train_257.png,L,"[0, 255]",True
+train,train_258.png,L,"[0, 255]",True
+train,train_259.png,L,"[0, 255]",True
+train,train_26.png,L,"[0, 255]",True
+train,train_260.png,L,[0],True
+train,train_261.png,L,"[0, 255]",True
+train,train_262.png,L,"[0, 255]",True
+train,train_263.png,L,"[0, 255]",True
+train,train_264.png,L,[0],True
+train,train_265.png,L,[0],True
+train,train_266.png,L,"[0, 255]",True
+train,train_267.png,L,"[0, 255]",True
+train,train_268.png,L,"[0, 255]",True
+train,train_269.png,L,[0],True
+train,train_27.png,L,"[0, 255]",True
+train,train_270.png,L,"[0, 255]",True
+train,train_271.png,L,"[0, 255]",True
+train,train_272.png,L,"[0, 255]",True
+train,train_273.png,L,"[0, 255]",True
+train,train_274.png,L,"[0, 255]",True
+train,train_275.png,L,"[0, 255]",True
+train,train_276.png,L,"[0, 255]",True
+train,train_277.png,L,"[0, 255]",True
+train,train_278.png,L,"[0, 255]",True
+train,train_279.png,L,"[0, 255]",True
+train,train_28.png,L,"[0, 254, 255]",False
+train,train_280.png,L,[0],True
+train,train_281.png,L,"[0, 255]",True
+train,train_282.png,L,"[0, 255]",True
+train,train_283.png,L,"[0, 255]",True
+train,train_284.png,L,"[0, 255]",True
+train,train_285.png,L,"[0, 255]",True
+train,train_286.png,L,"[0, 255]",True
+train,train_287.png,L,"[0, 255]",True
+train,train_288.png,L,"[0, 255]",True
+train,train_289.png,L,"[0, 255]",True
+train,train_29.png,L,"[0, 255]",True
+train,train_290.png,L,"[0, 255]",True
+train,train_291.png,L,"[0, 255]",True
+train,train_292.png,L,"[0, 255]",True
+train,train_293.png,L,"[0, 255]",True
+train,train_294.png,L,[0],True
+train,train_295.png,L,"[0, 255]",True
+train,train_296.png,L,"[0, 255]",True
+train,train_297.png,L,"[0, 255]",True
+train,train_298.png,L,"[0, 255]",True
+train,train_299.png,L,"[0, 255]",True
+train,train_3.png,L,"[0, 255]",True
+train,train_30.png,L,"[0, 255]",True
+train,train_300.png,L,"[0, 255]",True
+train,train_301.png,L,"[0, 255]",True
+train,train_302.png,L,[0],True
+train,train_303.png,L,[0],True
+train,train_304.png,L,"[0, 255]",True
+train,train_305.png,L,"[0, 255]",True
+train,train_306.png,L,[0],True
+train,train_307.png,L,"[0, 255]",True
+train,train_308.png,L,"[0, 255]",True
+train,train_309.png,L,[0],True
+train,train_31.png,L,"[0, 254, 255]",False
+train,train_310.png,L,[0],True
+train,train_311.png,L,"[0, 255]",True
+train,train_312.png,L,"[0, 255]",True
+train,train_313.png,L,"[0, 255]",True
+train,train_314.png,L,"[0, 255]",True
+train,train_315.png,L,"[0, 255]",True
+train,train_316.png,L,"[0, 255]",True
+train,train_317.png,L,[0],True
+train,train_318.png,L,"[0, 255]",True
+train,train_319.png,L,[0],True
+train,train_32.png,L,"[0, 255]",True
+train,train_320.png,L,"[0, 255]",True
+train,train_321.png,L,"[0, 255]",True
+train,train_322.png,L,"[0, 255]",True
+train,train_323.png,L,"[0, 255]",True
+train,train_324.png,L,"[0, 255]",True
+train,train_325.png,L,"[0, 255]",True
+train,train_326.png,L,"[0, 255]",True
+train,train_327.png,L,"[0, 255]",True
+train,train_328.png,L,"[0, 255]",True
+train,train_329.png,L,"[0, 255]",True
+train,train_33.png,L,"[0, 255]",True
+train,train_330.png,L,"[0, 255]",True
+train,train_331.png,L,"[0, 255]",True
+train,train_332.png,L,"[0, 255]",True
+train,train_333.png,L,"[0, 255]",True
+train,train_334.png,L,"[0, 255]",True
+train,train_335.png,L,"[0, 255]",True
+train,train_336.png,L,"[0, 255]",True
+train,train_337.png,L,[0],True
+train,train_338.png,L,"[0, 255]",True
+train,train_339.png,L,[0],True
+train,train_34.png,L,"[0, 255]",True
+train,train_340.png,L,"[0, 255]",True
+train,train_341.png,L,"[0, 255]",True
+train,train_342.png,L,"[0, 255]",True
+train,train_343.png,L,[0],True
+train,train_344.png,L,"[0, 255]",True
+train,train_345.png,L,"[0, 255]",True
+train,train_346.png,L,"[0, 255]",True
+train,train_347.png,L,"[0, 255]",True
+train,train_348.png,L,"[0, 255]",True
+train,train_349.png,L,"[0, 255]",True
+train,train_35.png,L,"[0, 255]",True
+train,train_350.png,L,"[0, 255]",True
+train,train_351.png,L,"[0, 255]",True
+train,train_352.png,L,"[0, 255]",True
+train,train_353.png,L,"[0, 255]",True
+train,train_354.png,L,"[0, 255]",True
+train,train_355.png,L,"[0, 255]",True
+train,train_356.png,L,"[0, 255]",True
+train,train_357.png,L,"[0, 255]",True
+train,train_358.png,L,"[0, 255]",True
+train,train_359.png,L,"[0, 255]",True
+train,train_36.png,L,"[0, 255]",True
+train,train_360.png,L,"[0, 255]",True
+train,train_361.png,L,"[0, 255]",True
+train,train_362.png,L,"[0, 255]",True
+train,train_363.png,L,"[0, 255]",True
+train,train_364.png,L,"[0, 255]",True
+train,train_365.png,L,"[0, 255]",True
+train,train_366.png,L,"[0, 255]",True
+train,train_367.png,L,"[0, 255]",True
+train,train_368.png,L,"[0, 255]",True
+train,train_369.png,L,"[0, 255]",True
+train,train_37.png,L,"[0, 255]",True
+train,train_370.png,L,"[0, 255]",True
+train,train_371.png,L,"[0, 255]",True
+train,train_372.png,L,"[0, 255]",True
+train,train_373.png,L,"[0, 255]",True
+train,train_374.png,L,"[0, 255]",True
+train,train_375.png,L,"[0, 255]",True
+train,train_376.png,L,[0],True
+train,train_377.png,L,"[0, 255]",True
+train,train_378.png,L,"[0, 255]",True
+train,train_379.png,L,"[0, 255]",True
+train,train_38.png,L,"[0, 255]",True
+train,train_380.png,L,"[0, 255]",True
+train,train_381.png,L,"[0, 255]",True
+train,train_382.png,L,"[0, 255]",True
+train,train_383.png,L,"[0, 255]",True
+train,train_384.png,L,[0],True
+train,train_385.png,L,"[0, 255]",True
+train,train_386.png,L,"[0, 255]",True
+train,train_387.png,L,[0],True
+train,train_388.png,L,[0],True
+train,train_389.png,L,"[0, 255]",True
+train,train_39.png,L,"[0, 255]",True
+train,train_390.png,L,"[0, 255]",True
+train,train_391.png,L,"[0, 255]",True
+train,train_392.png,L,"[0, 255]",True
+train,train_393.png,L,"[0, 255]",True
+train,train_394.png,L,"[0, 255]",True
+train,train_395.png,L,"[0, 255]",True
+train,train_396.png,L,"[0, 255]",True
+train,train_397.png,L,"[0, 255]",True
+train,train_398.png,L,"[0, 255]",True
+train,train_399.png,L,"[0, 255]",True
+train,train_4.png,L,"[0, 255]",True
+train,train_40.png,L,"[0, 255]",True
+train,train_400.png,L,"[0, 255]",True
+train,train_401.png,L,"[0, 255]",True
+train,train_402.png,L,"[0, 255]",True
+train,train_403.png,L,[0],True
+train,train_404.png,L,"[0, 255]",True
+train,train_405.png,L,"[0, 255]",True
+train,train_406.png,L,"[0, 255]",True
+train,train_407.png,L,"[0, 255]",True
+train,train_408.png,L,[0],True
+train,train_409.png,L,"[0, 255]",True
+train,train_41.png,L,"[0, 255]",True
+train,train_410.png,L,"[0, 255]",True
+train,train_411.png,L,"[0, 255]",True
+train,train_412.png,L,"[0, 255]",True
+train,train_413.png,L,"[0, 255]",True
+train,train_414.png,L,"[0, 255]",True
+train,train_415.png,L,"[0, 255]",True
+train,train_416.png,L,"[0, 255]",True
+train,train_417.png,L,"[0, 255]",True
+train,train_418.png,L,"[0, 255]",True
+train,train_419.png,L,[0],True
+train,train_42.png,L,"[0, 255]",True
+train,train_420.png,L,"[0, 255]",True
+train,train_421.png,L,"[0, 255]",True
+train,train_422.png,L,"[0, 255]",True
+train,train_423.png,L,[0],True
+train,train_424.png,L,[0],True
+train,train_425.png,L,"[0, 255]",True
+train,train_426.png,L,"[0, 255]",True
+train,train_427.png,L,"[0, 255]",True
+train,train_428.png,L,[0],True
+train,train_429.png,L,"[0, 255]",True
+train,train_43.png,L,"[0, 255]",True
+train,train_430.png,L,"[0, 255]",True
+train,train_431.png,L,"[0, 255]",True
+train,train_432.png,L,[0],True
+train,train_433.png,L,[0],True
+train,train_434.png,L,[0],True
+train,train_435.png,L,[0],True
+train,train_436.png,L,"[0, 255]",True
+train,train_437.png,L,"[0, 255]",True
+train,train_438.png,L,"[0, 255]",True
+train,train_439.png,L,"[0, 255]",True
+train,train_44.png,L,"[0, 255]",True
+train,train_440.png,L,"[0, 255]",True
+train,train_441.png,L,"[0, 255]",True
+train,train_442.png,L,"[0, 255]",True
+train,train_443.png,L,"[0, 255]",True
+train,train_444.png,L,"[0, 255]",True
+train,train_445.png,L,"[0, 255]",True
+train,train_45.png,L,"[0, 255]",True
+train,train_46.png,L,"[0, 255]",True
+train,train_47.png,L,"[0, 255]",True
+train,train_48.png,L,"[0, 255]",True
+train,train_49.png,L,"[0, 255]",True
+train,train_5.png,L,"[0, 255]",True
+train,train_50.png,L,"[0, 255]",True
+train,train_51.png,L,"[0, 255]",True
+train,train_52.png,L,"[0, 255]",True
+train,train_53.png,L,"[0, 255]",True
+train,train_54.png,L,"[0, 255]",True
+train,train_55.png,L,"[0, 255]",True
+train,train_56.png,L,"[0, 254, 255]",False
+train,train_57.png,L,"[0, 255]",True
+train,train_58.png,L,"[0, 254, 255]",False
+train,train_59.png,L,"[0, 254, 255]",False
+train,train_6.png,L,"[0, 255]",True
+train,train_60.png,L,"[0, 254, 255]",False
+train,train_61.png,L,"[0, 255]",True
+train,train_62.png,L,"[0, 255]",True
+train,train_63.png,L,"[0, 255]",True
+train,train_64.png,L,"[0, 255]",True
+train,train_65.png,L,"[0, 255]",True
+train,train_66.png,L,"[0, 255]",True
+train,train_67.png,L,"[0, 255]",True
+train,train_68.png,L,"[0, 255]",True
+train,train_69.png,L,"[0, 255]",True
+train,train_7.png,L,"[0, 255]",True
+train,train_70.png,L,"[0, 255]",True
+train,train_71.png,L,"[0, 255]",True
+train,train_72.png,L,"[0, 255]",True
+train,train_73.png,L,"[0, 255]",True
+train,train_74.png,L,"[0, 255]",True
+train,train_75.png,L,"[0, 255]",True
+train,train_76.png,L,"[0, 255]",True
+train,train_77.png,L,"[0, 255]",True
+train,train_78.png,L,"[0, 255]",True
+train,train_79.png,L,"[0, 255]",True
+train,train_8.png,L,"[0, 255]",True
+train,train_80.png,L,"[0, 255]",True
+train,train_81.png,L,"[0, 255]",True
+train,train_82.png,L,"[0, 255]",True
+train,train_83.png,L,"[0, 255]",True
+train,train_84.png,L,"[0, 255]",True
+train,train_85.png,L,"[0, 255]",True
+train,train_86.png,L,"[0, 255]",True
+train,train_87.png,L,"[0, 255]",True
+train,train_88.png,L,"[0, 255]",True
+train,train_89.png,L,"[0, 255]",True
+train,train_9.png,L,"[0, 255]",True
+train,train_90.png,L,"[0, 255]",True
+train,train_91.png,L,"[0, 255]",True
+train,train_92.png,L,"[0, 255]",True
+train,train_93.png,L,"[0, 255]",True
+train,train_94.png,L,"[0, 255]",True
+train,train_95.png,L,"[0, 255]",True
+train,train_96.png,L,"[0, 255]",True
+train,train_97.png,L,"[0, 255]",True
+train,train_98.png,L,"[0, 255]",True
+train,train_99.png,L,"[0, 255]",True
+val,val_1.png,L,"[0, 255]",True
+val,val_10.png,L,"[0, 255]",True
+val,val_11.png,L,"[0, 255]",True
+val,val_12.png,L,"[0, 255]",True
+val,val_13.png,L,"[0, 255]",True
+val,val_14.png,L,"[0, 255]",True
+val,val_15.png,L,"[0, 255]",True
+val,val_16.png,L,"[0, 255]",True
+val,val_17.png,L,"[0, 255]",True
+val,val_18.png,L,"[0, 255]",True
+val,val_19.png,L,"[0, 255]",True
+val,val_2.png,L,"[0, 255]",True
+val,val_20.png,L,"[0, 255]",True
+val,val_21.png,L,"[0, 255]",True
+val,val_22.png,L,"[0, 255]",True
+val,val_23.png,L,"[0, 255]",True
+val,val_24.png,L,"[0, 255]",True
+val,val_25.png,L,"[0, 255]",True
+val,val_26.png,L,[0],True
+val,val_27.png,L,"[0, 255]",True
+val,val_28.png,L,"[0, 255]",True
+val,val_29.png,L,[0],True
+val,val_3.png,L,"[0, 255]",True
+val,val_30.png,L,[0],True
+val,val_31.png,L,[0],True
+val,val_32.png,L,[0],True
+val,val_33.png,L,"[0, 255]",True
+val,val_34.png,L,"[0, 156, 255]",False
+val,val_35.png,L,"[0, 255]",True
+val,val_36.png,L,"[0, 156, 255]",False
+val,val_37.png,L,"[0, 255]",True
+val,val_38.png,L,"[0, 255]",True
+val,val_39.png,L,"[0, 255]",True
+val,val_4.png,L,"[0, 255]",True
+val,val_40.png,L,"[0, 255]",True
+val,val_41.png,L,"[0, 255]",True
+val,val_42.png,L,"[0, 255]",True
+val,val_43.png,L,"[0, 255]",True
+val,val_44.png,L,"[0, 255]",True
+val,val_45.png,L,[0],True
+val,val_46.png,L,"[0, 255]",True
+val,val_47.png,L,"[0, 255]",True
+val,val_48.png,L,"[0, 255]",True
+val,val_49.png,L,"[0, 255]",True
+val,val_5.png,L,"[0, 255]",True
+val,val_50.png,L,"[0, 255]",True
+val,val_51.png,L,"[0, 255]",True
+val,val_52.png,L,"[0, 255]",True
+val,val_53.png,L,"[0, 255]",True
+val,val_54.png,L,"[0, 255]",True
+val,val_55.png,L,[0],True
+val,val_56.png,L,"[0, 255]",True
+val,val_57.png,L,"[0, 255]",True
+val,val_58.png,L,"[0, 255]",True
+val,val_59.png,L,"[0, 255]",True
+val,val_6.png,L,"[0, 255]",True
+val,val_60.png,L,"[0, 255]",True
+val,val_61.png,L,"[0, 255]",True
+val,val_62.png,L,[0],True
+val,val_63.png,L,"[0, 255]",True
+val,val_64.png,L,"[0, 255]",True
+val,val_7.png,L,"[0, 254, 255]",False
+val,val_8.png,L,"[0, 255]",True
+val,val_9.png,L,"[0, 255]",True
+test,test_1.png,L,"[0, 255]",True
+test,test_10.png,L,"[0, 255]",True
+test,test_100.png,L,"[0, 255]",True
+test,test_101.png,L,"[0, 255]",True
+test,test_102.png,L,"[0, 255]",True
+test,test_103.png,L,"[0, 255]",True
+test,test_104.png,L,"[0, 255]",True
+test,test_105.png,L,"[0, 255]",True
+test,test_106.png,L,"[0, 255]",True
+test,test_107.png,L,"[0, 255]",True
+test,test_108.png,L,[0],True
+test,test_109.png,L,"[0, 255]",True
+test,test_11.png,L,"[0, 255]",True
+test,test_110.png,L,"[0, 255]",True
+test,test_111.png,L,"[0, 255]",True
+test,test_112.png,L,"[0, 255]",True
+test,test_113.png,L,"[0, 255]",True
+test,test_114.png,L,"[0, 255]",True
+test,test_115.png,L,"[0, 255]",True
+test,test_116.png,L,"[0, 255]",True
+test,test_117.png,L,[0],True
+test,test_118.png,L,"[0, 255]",True
+test,test_119.png,L,"[0, 255]",True
+test,test_12.png,L,"[0, 255]",True
+test,test_120.png,L,"[0, 255]",True
+test,test_121.png,L,"[0, 255]",True
+test,test_122.png,L,[0],True
+test,test_123.png,L,"[0, 255]",True
+test,test_124.png,L,"[0, 255]",True
+test,test_125.png,L,[0],True
+test,test_126.png,L,"[0, 255]",True
+test,test_127.png,L,"[0, 255]",True
+test,test_128.png,L,"[0, 255]",True
+test,test_13.png,L,"[0, 255]",True
+test,test_14.png,L,"[0, 255]",True
+test,test_15.png,L,"[0, 255]",True
+test,test_16.png,L,"[0, 255]",True
+test,test_17.png,L,"[0, 255]",True
+test,test_18.png,L,"[0, 254, 255]",False
+test,test_19.png,L,"[0, 255]",True
+test,test_2.png,L,"[0, 255]",True
+test,test_20.png,L,"[0, 255]",True
+test,test_21.png,L,"[0, 255]",True
+test,test_22.png,L,"[0, 255]",True
+test,test_23.png,L,"[0, 255]",True
+test,test_24.png,L,"[0, 255]",True
+test,test_25.png,L,"[0, 255]",True
+test,test_26.png,L,"[0, 255]",True
+test,test_27.png,L,"[0, 255]",True
+test,test_28.png,L,"[0, 255]",True
+test,test_29.png,L,"[0, 255]",True
+test,test_3.png,L,"[0, 255]",True
+test,test_30.png,L,"[0, 255]",True
+test,test_31.png,L,"[0, 255]",True
+test,test_32.png,L,"[0, 255]",True
+test,test_33.png,L,"[0, 255]",True
+test,test_34.png,L,"[0, 255]",True
+test,test_35.png,L,"[0, 255]",True
+test,test_36.png,L,"[0, 255]",True
+test,test_37.png,L,"[0, 255]",True
+test,test_38.png,L,"[0, 255]",True
+test,test_39.png,L,"[0, 255]",True
+test,test_4.png,L,"[0, 255]",True
+test,test_40.png,L,"[0, 255]",True
+test,test_41.png,L,"[0, 255]",True
+test,test_42.png,L,"[0, 255]",True
+test,test_43.png,L,"[0, 255]",True
+test,test_44.png,L,"[0, 255]",True
+test,test_45.png,L,"[0, 255]",True
+test,test_46.png,L,"[0, 255]",True
+test,test_47.png,L,"[0, 255]",True
+test,test_48.png,L,"[0, 255]",True
+test,test_49.png,L,"[0, 255]",True
+test,test_5.png,L,"[0, 255]",True
+test,test_50.png,L,"[0, 255]",True
+test,test_51.png,L,"[0, 255]",True
+test,test_52.png,L,"[0, 255]",True
+test,test_53.png,L,"[0, 255]",True
+test,test_54.png,L,"[0, 255]",True
+test,test_55.png,L,"[0, 255]",True
+test,test_56.png,L,"[0, 255]",True
+test,test_57.png,L,"[0, 255]",True
+test,test_58.png,L,"[0, 255]",True
+test,test_59.png,L,"[0, 255]",True
+test,test_6.png,L,"[0, 255]",True
+test,test_60.png,L,[0],True
+test,test_61.png,L,"[0, 255]",True
+test,test_62.png,L,[0],True
+test,test_63.png,L,"[0, 255]",True
+test,test_64.png,L,[0],True
+test,test_65.png,L,[0],True
+test,test_66.png,L,[0],True
+test,test_67.png,L,"[0, 255]",True
+test,test_68.png,L,"[0, 156, 255]",False
+test,test_69.png,L,"[0, 255]",True
+test,test_7.png,L,"[0, 255]",True
+test,test_70.png,L,"[0, 156, 255]",False
+test,test_71.png,L,"[0, 255]",True
+test,test_72.png,L,"[0, 255]",True
+test,test_73.png,L,"[0, 156, 255]",False
+test,test_74.png,L,"[0, 156, 255]",False
+test,test_75.png,L,"[0, 255]",True
+test,test_76.png,L,"[0, 255]",True
+test,test_77.png,L,"[0, 255]",True
+test,test_78.png,L,"[0, 255]",True
+test,test_79.png,L,"[0, 255]",True
+test,test_8.png,L,"[0, 255]",True
+test,test_80.png,L,"[0, 255]",True
+test,test_81.png,L,"[0, 255]",True
+test,test_82.png,L,"[0, 255]",True
+test,test_83.png,L,"[0, 255]",True
+test,test_84.png,L,"[0, 255]",True
+test,test_85.png,L,"[0, 255]",True
+test,test_86.png,L,"[0, 255]",True
+test,test_87.png,L,"[0, 255]",True
+test,test_88.png,L,"[0, 255]",True
+test,test_89.png,L,"[0, 255]",True
+test,test_9.png,L,"[0, 255]",True
+test,test_90.png,L,[0],True
+test,test_91.png,L,"[0, 255]",True
+test,test_92.png,L,"[0, 255]",True
+test,test_93.png,L,"[0, 255]",True
+test,test_94.png,L,"[0, 255]",True
+test,test_95.png,L,"[0, 255]",True
+test,test_96.png,L,"[0, 255]",True
+test,test_97.png,L,"[0, 255]",True
+test,test_98.png,L,"[0, 255]",True
+test,test_99.png,L,"[0, 255]",True

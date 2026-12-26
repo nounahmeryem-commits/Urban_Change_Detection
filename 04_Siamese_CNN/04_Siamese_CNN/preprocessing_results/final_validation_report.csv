@@ -1,0 +1,11 @@
+Vérification,Résultat
+Importation de model.py,Validé
+Nombre de paramètres,Validé
+Dimensions des entrées,Validé
+Dimensions des sorties,Validé
+Propagation avant,Validé
+BCEWithLogitsLoss,Validé
+Rétropropagation,Validé
+Symétrie du modèle,Validé
+Conversion en probabilités,Validé
+Compatibilité avec train.py,Validé

@@ -1,0 +1,4 @@
+Ensemble,Nombre_patches,Batch_size,Nombre_batches,Shuffle,Augmentation,Num_workers
+Train,7120,16,445,True,True,0
+Validation,1024,16,64,False,False,0
+Test,2048,16,128,False,False,0

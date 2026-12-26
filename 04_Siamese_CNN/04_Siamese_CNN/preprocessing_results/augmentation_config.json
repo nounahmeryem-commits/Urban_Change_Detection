@@ -1,0 +1,24 @@
+{
+    "enabled_for": [
+        "train"
+    ],
+    "disabled_for": [
+        "val",
+        "test"
+    ],
+    "synchronized": true,
+    "dynamic": true,
+    "transformations": {
+        "horizontal_flip": true,
+        "horizontal_flip_probability": 0.5,
+        "vertical_flip": true,
+        "vertical_flip_probability": 0.5,
+        "rotation": true,
+        "rotation_probability": 0.5,
+        "rotation_angles": [
+            90,
+            180,
+            270
+        ]
+    }
+}

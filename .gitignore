@@ -1,0 +1,23 @@
+﻿
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Informations confidentielles
+.env
+kaggle.json
+
+# Experiments de pertes
+/06_Loss_Experiments/**/*.pt
+/06_Loss_Experiments/**/*.pth
+/06_Loss_Experiments/**/*.ckpt
+/06_Loss_Experiments/**/*.npz
+/06_Loss_Experiments/**/*.zip
+/06_Loss_Experiments/**/qualitative_predictions.png
+/06_Loss_Experiments/**/qualitative_errors.png
+/06_Loss_Experiments/**/visual_validation*.png
+
+# Donnees raster NLCD
+/07_NLCD_Analysis/**/*.tif
+/07_NLCD_Analysis/**/*.tiff

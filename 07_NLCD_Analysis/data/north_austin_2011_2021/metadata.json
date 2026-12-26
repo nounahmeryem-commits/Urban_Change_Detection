@@ -1,0 +1,158 @@
+{
+  "product": "Annual NLCD CONUS Land Cover",
+  "collection": "version servie par WCS à la date de récupération (non épinglée)",
+  "catalogue": "https://www.mrlc.gov/data-services-page",
+  "endpoint": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs",
+  "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+  "wcs_version": "1.0.0",
+  "years": [
+    2011,
+    2021
+  ],
+  "bounds_wgs84": [
+    -97.76,
+    30.44,
+    -97.62,
+    30.55
+  ],
+  "bounds_epsg5070": [
+    -168720,
+    819540,
+    -155070,
+    832020
+  ],
+  "resolution_m": 30,
+  "pixel_area_m2": 900,
+  "nodata_policy": "masque GeoTIFF et exclusion du code 250",
+  "common_valid_pixels": 189280,
+  "different_class_pixels": 25305,
+  "files": {
+    "nlcd_land_cover_2011.tif": {
+      "year": 2011,
+      "request_url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&CRS=EPSG%3A5070&BBOX=-168720%2C819540%2C-155070%2C832020&time=2011-01-01T00%3A00%3A00.000Z&format=image%2Fgeotiff&resx=30&resy=30",
+      "parameters": {
+        "service": "WCS",
+        "version": "1.0.0",
+        "request": "GetCoverage",
+        "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+        "CRS": "EPSG:5070",
+        "BBOX": "-168720,819540,-155070,832020",
+        "time": "2011-01-01T00:00:00.000Z",
+        "format": "image/geotiff",
+        "resx": 30,
+        "resy": 30
+      },
+      "content_type": "image/tiff",
+      "bytes": 374690,
+      "retrieved_utc": "2026-12-22T20:42:21.032279+00:00",
+      "crs": "EPSG:5070",
+      "shape": [
+        416,
+        455
+      ],
+      "transform": [
+        29.999999981554787,
+        0.0,
+        -168719.99988540655,
+        0.0,
+        -30.000000103512125,
+        832020.0062301086
+      ],
+      "bounds": [
+        -168719.99988540655,
+        819540.0061870475,
+        -155069.99989379913,
+        832020.0062301086
+      ],
+      "resolution_m": [
+        29.999999981554787,
+        30.000000103512125
+      ],
+      "dtype": "uint8",
+      "nodata": 250.0,
+      "valid_pixels": 189280,
+      "nodata_pixels": 0,
+      "classes": [
+        11,
+        21,
+        22,
+        23,
+        24,
+        31,
+        41,
+        42,
+        52,
+        71,
+        81,
+        82,
+        90,
+        95
+      ],
+      "sha256": "3a005ff4fc364e9e02854919736477eaab8b6a08b91f33ea59c20712bffe6f90"
+    },
+    "nlcd_land_cover_2021.tif": {
+      "year": 2021,
+      "request_url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&CRS=EPSG%3A5070&BBOX=-168720%2C819540%2C-155070%2C832020&time=2021-01-01T00%3A00%3A00.000Z&format=image%2Fgeotiff&resx=30&resy=30",
+      "parameters": {
+        "service": "WCS",
+        "version": "1.0.0",
+        "request": "GetCoverage",
+        "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+        "CRS": "EPSG:5070",
+        "BBOX": "-168720,819540,-155070,832020",
+        "time": "2021-01-01T00:00:00.000Z",
+        "format": "image/geotiff",
+        "resx": 30,
+        "resy": 30
+      },
+      "content_type": "image/tiff",
+      "bytes": 374690,
+      "retrieved_utc": "2026-12-22T20:42:21.195409+00:00",
+      "crs": "EPSG:5070",
+      "shape": [
+        416,
+        455
+      ],
+      "transform": [
+        29.999999981554787,
+        0.0,
+        -168719.99988540655,
+        0.0,
+        -30.000000103512125,
+        832020.0062301086
+      ],
+      "bounds": [
+        -168719.99988540655,
+        819540.0061870475,
+        -155069.99989379913,
+        832020.0062301086
+      ],
+      "resolution_m": [
+        29.999999981554787,
+        30.000000103512125
+      ],
+      "dtype": "uint8",
+      "nodata": 250.0,
+      "valid_pixels": 189280,
+      "nodata_pixels": 0,
+      "classes": [
+        11,
+        21,
+        22,
+        23,
+        24,
+        31,
+        41,
+        42,
+        52,
+        71,
+        81,
+        82,
+        90,
+        95
+      ],
+      "sha256": "c537d8242223e92f695a9a6298525376dcc6a50fe9c45e92841f3123e7446db4"
+    }
+  },
+  "study_note": "Analyse contextuelle indépendante; correspondance LEVIR-CD non établie."
+}

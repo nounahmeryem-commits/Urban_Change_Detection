@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "train": 445,
+    "val": 64,
+    "test": 128
+  },
+  "dataset_sha256": "2f62f03d3e2a192f24a2d90a9789ab4e4e1cb27865e45afe1ef13d750abd4cb6",
+  "exact_cross_split_pairs": 0,
+  "sampling": {
+    "sampling_seed": 42,
+    "sweeps": 10,
+    "sampled_crops": 17800,
+    "raw_positive_fraction": 0.045889888720565965,
+    "sampled_positive_fraction": 0.08247302709000834,
+    "pos_weight": 11.1251763792862,
+    "sampled_positive_pixels": 96208151,
+    "sampled_negative_pixels": 1070332649
+  },
+  "train_sha256": "b6c73ff0a522e7e602dbfefc279bf2ece2267a1484c4541f07385dae37cba8b1"
+}

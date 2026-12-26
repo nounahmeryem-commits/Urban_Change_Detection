@@ -1,0 +1,17 @@
+{
+  "loss": "weighted_bce",
+  "threshold": 0.8,
+  "evaluation_platform": "Kaggle",
+  "evaluation_torch_version": "2.11.0+cu130",
+  "accuracy": 0.9879908710718155,
+  "balanced_accuracy": 0.9467169981528587,
+  "precision": 0.8684040954484145,
+  "recall": 0.9007608735713145,
+  "specificity": 0.9926731227344029,
+  "f1": 0.884286593197062,
+  "iou": 0.7925750356724436,
+  "tp": 6158866,
+  "tn": 126447024,
+  "fp": 933300,
+  "fn": 678538
+}

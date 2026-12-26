@@ -1,0 +1,41 @@
+{
+  "model": "siamese_unet_v2",
+  "max_epochs": 50,
+  "patience": 10,
+  "min_delta": 0.001,
+  "seed": 42,
+  "scene_batch": 2,
+  "crop_batch": 8,
+  "val_batch": 2,
+  "workers": 2,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "pretrained": true,
+  "ema": 0.99,
+  "gradient_clip": 1.0,
+  "drop_last_train": true,
+  "jitter": true,
+  "amp": true,
+  "threshold_grid": [
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "selection": "max_val_f1_over_common_threshold_grid",
+  "pos_weight": 11.1251763792862,
+  "dice_smooth": 1.0,
+  "bce_weight": 0.5,
+  "dataset_sha256": "2f62f03d3e2a192f24a2d90a9789ab4e4e1cb27865e45afe1ef13d750abd4cb6",
+  "code_sha256": {
+    "model": "7a2d0fea4e04a49171c52833778c95f11dfd9a9ce418ada7fffab636b63c30ba",
+    "train": "b6c73ff0a522e7e602dbfefc279bf2ece2267a1484c4541f07385dae37cba8b1",
+    "losses": "226f93ced940c20098c381e5572b9c5783f8d12d5dceaf33115a9d31e969a5fe"
+  },
+  "script_sha256": "056f9f63b4a3f8f3bf4b486921ac3c422074dee27b3574d4f7332a15a5cfff80",
+  "torch_version": "2.14.1+cu130"
+}

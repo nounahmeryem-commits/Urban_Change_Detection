@@ -1,0 +1,21 @@
+{
+  "loss": "bce_dice",
+  "epochs_completed": 38,
+  "best_epoch": 36,
+  "threshold": 0.4,
+  "stop_reason": "early_stopping",
+  "val_loss": 0.09722604870330542,
+  "validation": {
+    "accuracy": 0.9915701001882553,
+    "balanced_accuracy": 0.9445807026470039,
+    "precision": 0.9046408759118838,
+    "recall": 0.8932860793077931,
+    "specificity": 0.9958753259862146,
+    "f1": 0.8989276220358547,
+    "iou": 0.8164110189540392,
+    "tp": 2515733,
+    "tn": 64027410,
+    "fp": 265186,
+    "fn": 300535
+  }
+}

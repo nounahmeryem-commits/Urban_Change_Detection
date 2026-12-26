@@ -1,0 +1,7 @@
+{
+    "batch_size": 16,
+    "num_workers": 0,
+    "pin_memory": false,
+    "drop_last": false,
+    "seed": 42
+}

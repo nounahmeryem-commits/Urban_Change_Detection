@@ -1,0 +1,27 @@
+# Urban Change Detection - Siamese CNN (LEVIR-CD)
+# Installation : python -m pip install -r requirements.txt
+
+# Deep learning
+torch
+torchvision
+
+# Traitement des donnees et des images
+numpy
+pandas
+Pillow
+opencv-python
+
+# Visualisation et suivi des experiences
+matplotlib
+seaborn
+tqdm
+
+# Acquisition des donnees
+kagglehub
+
+# Execution locale des notebooks
+jupyter
+ipykernel
+
+# google.colab est fourni par Google Colab.
+# Les versions exactes des environnements d'entraînement ne sont pas figees.

@@ -1,0 +1,2 @@
+model,dataset,seed,loss_function,best_epoch,train_loss,val_loss,optimal_threshold,precision,recall,f1_score,iou
+Siamese CNN,LEVIR-CD,42,BCEWithLogitsLoss,36,0.05491233956947755,0.07254573559112032,0.3,0.6938,0.6618,0.6774,0.5122

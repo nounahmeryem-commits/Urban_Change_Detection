@@ -1,0 +1,4 @@
+Ensemble,Nombre de patches,Dimensions T1 et T2,Dimensions masque,Type,Normalisation,Augmentation
+Train,7120,3 x 256 x 256,1 x 256 x 256,float32,Oui,Oui
+Validation,1024,3 x 256 x 256,1 x 256 x 256,float32,Oui,Non
+Test,2048,3 x 256 x 256,1 x 256 x 256,float32,Oui,Non

@@ -1,0 +1,9 @@
+{
+  "method": "Optimized Combined Baseline",
+  "threshold": 55,
+  "kernel_size": 5,
+  "selection": "validation F1-score",
+  "mask_threshold": 127,
+  "nominal_resolution_m": 0.5,
+  "test_status": "exploratory: previously inspected"
+}

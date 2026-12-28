@@ -36,7 +36,7 @@ Deux branches à poids partagés extraient les caractéristiques de T1 et T2 ; l
 
 ## 4. Siamese U-Net et fonctions de perte
 
-Le modèle utilise une structure encodeur-décodeur avec connexions de saut pour reconstruire spatialement le masque. V1 et V2 figurent dans le dépôt. Sur V2, les expériences comparent :
+Le modèle utilise une structure encodeur-décodeur avec connexions de saut pour reconstruire spatialement le masque. Le module 05 conserve le travail original du membre 3 ; le module 06 réutilise ce modèle pour les expériences de pertes. Les copies figées des dépendances V2 se trouvent dans `06_Loss_Experiments/version_2/unet_dependencies/`. Sur V2, les expériences comparent :
 
 - BCE ;
 - Weighted BCE ;

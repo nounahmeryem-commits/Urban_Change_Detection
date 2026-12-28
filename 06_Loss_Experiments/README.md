@@ -20,6 +20,7 @@ l'evaluation et l'analyse des erreurs.
 
 - Les fichiers a la racine correspondent a la version 1.
 - version_2/ contient les experiences de reference.
+- version_2/unet_dependencies/ contient les deux copies V2 du modele et du script du membre 3, utilisees par les experiences du membre 4. Le module 05 conserve le travail original du membre 3.
 - runs/ contient les historiques des experiences Colab.
 - runs_kaggle/ contient les historiques des experiences Kaggle.
 - final_results/ contient les resultats consolides et les graphiques.
@@ -56,10 +57,39 @@ Les experiences V1 necessitent les fichiers suivants :
 - 02_Data_Preprocessing/02_dataset.py
 - 05_Siamese_UNet/model.py
 
-Les experiences V2 reutilisent :
+Les experiences V2 reutilisent les copies figees dans ce module :
 
-- 05_Siamese_UNet/version_2/model.py
-- 05_Siamese_UNet/version_2/train.py
+- version_2/unet_dependencies/model.py
+- version_2/unet_dependencies/train.py
+
+Ces deux fichiers sont les dependances initialement ajoutees par Nouhaila dans
+05_Siamese_UNet/version_2 (commit 14ff7f4), deplacees **sans modification de leur
+contenu** (hors fins de ligne de Git). Le modele original du membre 3 reste
+dans 05_Siamese_UNet, utilise en lecture seule pour V1.
+
+### Reorganisation et integrite des resultats V2
+
+Le nouveau chemin des dependances et les controles de compatibilite ne
+modifient ni les hyperparametres, ni les calculs, ni les scores deja obtenus.
+Les protocol.json historiques, checkpoints et tableaux restent inchanges.
+Le controle de compatibilite autorise exclusivement les deux empreintes
+SHA-256 historiques et reorganisees du script experimental si tous les
+autres champs du protocole concordent. Les empreintes des fichiers Python sont
+calculees avec fins de ligne LF pour retrouver les valeurs Colab sous Windows.
+
+Pour verifier les fichiers publics sans GPU ni donnees :
+
+```bash
+python 06_Loss_Experiments/version_2/protocol_compat.py
+```
+
+Pour reproduire les experiences, recuperer la version reorganisee des scripts
+et placer les checkpoints correspondants dans leurs dossiers d'origine.
+Un ancien instantane Colab/Kaggle conserve ses chemins et son script historiques ;
+le notebook Kaggle verifie la version du script effectivement chargee.
+Ne pas ecraser les resultats historiques ni relancer automatiquement les
+entrainements. La V1 requiert aussi les fichiers de preprocessing de l'equipe
+mentionnes ci-dessus, non fournis par cette reorganisation.
 
 Les donnees LEVIR-CD, les checkpoints et les fichiers de
 predictions ne sont pas inclus dans ce depot public.

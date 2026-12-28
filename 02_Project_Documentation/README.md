@@ -28,8 +28,8 @@ Les blocs Exploration et Préparation décrivent des étapes logiques communes ;
 | 02_Project_Documentation | Documentation et architecture |
 | [03_Baseline](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/03_Baseline) | Références classiques et Gradient Boosting |
 | [04_Siamese_CNN](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/04_Siamese_CNN/04_Siamese_CNN) | CNN siamois, préparation, entraînement et évaluation |
-| [05_Siamese_UNet](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/05_Siamese_UNet) | Segmentation siamoise, versions 1 et 2 |
-| [06_Loss_Experiments](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/06_Loss_Experiments) | Comparaison des fonctions de perte |
+| [05_Siamese_UNet](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/05_Siamese_UNet) | Architecture et entraînement original du Siamese U-Net (membre 3) |
+| [06_Loss_Experiments](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/06_Loss_Experiments) | Comparaison des fonctions de perte V1/V2 et copies des dépendances V2 (membre 4) |
 | [07_NLCD_Analysis](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/07_NLCD_Analysis) | Analyse territoriale indépendante |
 | [08_Results](https://github.com/nounahmeryem-commits/Urban_Change_Detection/tree/main/08_Results) | Synthèse et métriques comparatives |
 | 09_Application | Interface interactive envisagée, non présente sur main lors de la consultation |

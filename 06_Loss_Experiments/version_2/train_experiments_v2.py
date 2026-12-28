@@ -14,6 +14,8 @@ import sys
 import time
 from pathlib import Path
 
+from protocol_compat import source_sha256, protocols_compatible
+
 import numpy as np
 from PIL import Image
 import torch
@@ -22,7 +24,7 @@ from torch.optim.swa_utils import AveragedModel, get_ema_multi_avg_fn
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-MODEL_DIR = ROOT / "05_Siamese_UNet" / "version_2"
+MODEL_DIR = HERE / "unet_dependencies"
 RUNS = HERE / "runs"
 CSV_PATH = HERE / "comparison_results_v2.csv"
 FILES = {
@@ -302,7 +304,7 @@ def prepare_data(data):
     data = Path(data).resolve()
     audit = audit_dataset(data)
     audit["sampling"] = estimate_pos_weight(data)
-    audit["train_sha256"] = sha256_file(FILES["train"])
+    audit["train_sha256"] = source_sha256(FILES["train"])
     path = HERE / "data_audit.json"
     if path.exists():
         old = json.loads(path.read_text(encoding="utf-8"))
@@ -464,8 +466,8 @@ def protocol(prepared, scene_batch=SCENE_BATCH):
         "pos_weight": prepared["audit"]["sampling"]["pos_weight"],
         "dice_smooth": SMOOTH, "bce_weight": BCE_WEIGHT,
         "dataset_sha256": prepared["audit"]["dataset_sha256"],
-        "code_sha256": {k: sha256_file(p) for k, p in FILES.items()},
-        "script_sha256": sha256_file(Path(__file__)),
+        "code_sha256": {k: source_sha256(p) for k, p in FILES.items()},
+        "script_sha256": source_sha256(Path(__file__)),
         "torch_version": str(torch.__version__),
     }
 
@@ -475,7 +477,7 @@ def ensure_protocol(prepared, scene_batch):
     settings = protocol(prepared, scene_batch)
     path = RUNS / "protocol.json"
     if path.exists():
-        if json.loads(path.read_text(encoding="utf-8")) != settings:
+        if not protocols_compatible(json.loads(path.read_text(encoding="utf-8")), settings):
             raise RuntimeError("Protocole V2 différent. Ne pas mélanger les expériences.")
     else:
         atomic_json(path, settings)
@@ -551,7 +553,7 @@ def run_experiment(name, prepared, scene_batch=SCENE_BATCH):
 
     if last.exists():
         ck = torch.load(last, map_location="cpu", weights_only=True)
-        if ck["protocol"] != settings or ck["loss"] != name:
+        if not protocols_compatible(ck["protocol"], settings) or ck["loss"] != name:
             raise RuntimeError("Checkpoint incompatible avec le protocole.")
         model.load_state_dict(ck["model"])
         ema.load_state_dict(ck["ema"])
@@ -651,7 +653,7 @@ def evaluate_tests(prepared):
     """Test indépendant après les quatre validations ; aucun réglage sur test."""
     device = require_gpu()
     settings = json.loads((RUNS / "protocol.json").read_text(encoding="utf-8"))
-    if settings != protocol(prepared, settings["scene_batch"]):
+    if not protocols_compatible(settings, protocol(prepared, settings["scene_batch"])):
         raise RuntimeError("Protocole modifié depuis l'entraînement.")
     validations = {}
     for name in LOSS_NAMES:

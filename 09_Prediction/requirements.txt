@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+requests
+pyproj
+rasterio
+scipy
+scikit-learn
+planetary-computer
+pystac-client

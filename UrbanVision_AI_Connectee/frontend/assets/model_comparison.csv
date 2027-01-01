@@ -1,0 +1,5 @@
+Model,Family,Accuracy,Precision,Recall,F1-score,IoU,Evidence,Selection
+Optimized Combined Baseline,Traitement classique,0.8953154236078262,0.14073690671789205,0.2066319322362698,0.1674343562861212,0.09136608931879711,Manifeste test relu et métriques recalculées,Validation F1 ; seuil 55 ; noyau 5
+Multi-scale Feature Gradient Boosting,Machine Learning,0.8801875710487366,0.22972733054618802,0.574550224032396,0.32821975070741627,0.1963294822069485,Manifeste test vérifié ; sélection sur validation ; test exploratoire,"Seed 42 ; validation F1 ; seuil 0,70 ; noyau 5"
+Siamese CNN,Deep Learning,0.9678897857666016,0.6937735351478651,0.6617865493979879,0.6774026457749669,0.5121760175997678,CSV final relu ; concordance avec la matrice archivée,"Seed 42 ; validation F1 ; seuil 0,30"
+Siamese U-Net V2 (Dice),Deep Learning,0.9890552312135696,0.9075533869670299,0.8742045957793338,0.8905669002013028,0.8027224898580122,Manifeste test relu ; effectifs et JSON concordants,"Seed 42 ; validation F1 ; Dice ; seuil 0,20"

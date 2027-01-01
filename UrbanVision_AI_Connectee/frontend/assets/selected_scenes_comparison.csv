@@ -1,0 +1,17 @@
+Image,Model,TP,TN,FP,FN,Evidence,Total_pixels,Changed_pixels,F1-score,IoU,Actual_area_m2,Predicted_area_m2
+test_109.png,Optimized Combined Baseline,1610,945471,98414,3081,Effectifs du notebook original exécuté,1048576,4691,0.030750131308790528,0.015615149604771835,1172.75,25006.0
+test_109.png,Siamese CNN,3490,1039798,4087,1201,Effectifs du notebook original exécuté,1048576,4691,0.5689598956635148,0.3975848712690818,1172.75,1894.25
+test_109.png,Siamese U-Net V2 (Dice),4141,1043681,204,550,Effectifs du notebook original exécuté,1048576,4691,0.916555998229305,0.8459652706843718,1172.75,1086.25
+test_34.png,Optimized Combined Baseline,54304,671232,237387,85653,Effectifs du notebook original exécuté,1048576,139957,0.25161242493883906,0.14391112618724558,34989.25,72922.75
+test_34.png,Siamese CNN,72654,873780,34839,67303,Effectifs du notebook original exécuté,1048576,139957,0.5872216609416043,0.4156502437126708,34989.25,26873.25
+test_34.png,Siamese U-Net V2 (Dice),121331,897786,10833,18626,Effectifs du notebook original exécuté,1048576,139957,0.8917430113809666,0.8046355859141853,34989.25,33041.0
+test_59.png,Optimized Combined Baseline,0,1014317,34029,230,Effectifs du notebook original exécuté,1048576,230,0.0,0.0,57.5,8507.25
+test_59.png,Siamese CNN,47,995608,52738,183,Effectifs du notebook original exécuté,1048576,230,0.0017730830896915968,0.000887328198157378,57.5,13196.25
+test_59.png,Siamese U-Net V2 (Dice),0,1048346,0,230,Effectifs du notebook original exécuté,1048576,230,0.0,0.0,57.5,0.0
+test_71.png,Optimized Combined Baseline,49434,884701,90073,24368,Effectifs du notebook original exécuté,1048576,73802,0.463496617582943,0.30165675057208235,18450.5,34876.75
+test_71.png,Siamese CNN,39962,968248,6526,33840,Effectifs du notebook original exécuté,1048576,73802,0.664427633219719,0.4974853102280649,18450.5,11622.0
+test_71.png,Siamese U-Net V2 (Dice),61761,971889,2885,12041,Effectifs du notebook original exécuté,1048576,73802,0.8921905697445972,0.8053646641542895,18450.5,16161.5
+test_109.png,Multi-scale Feature Gradient Boosting,3130,960109,83776,1561,Manifeste Gradient Boosting relu,1048576,4691,0.06834284965664815,0.03538042433901907,1172.75,21726.5
+test_34.png,Multi-scale Feature Gradient Boosting,80396,748602,160017,59561,Manifeste Gradient Boosting relu,1048576,139957,0.4227252412125036,0.2680098941908299,34989.25,60103.25
+test_59.png,Multi-scale Feature Gradient Boosting,0,1011600,36746,230,Manifeste Gradient Boosting relu,1048576,230,0.0,0.0,57.5,9186.5
+test_71.png,Multi-scale Feature Gradient Boosting,56387,865770,109004,17415,Manifeste Gradient Boosting relu,1048576,73802,0.4714770081064245,0.3084526766079888,18450.5,41347.75

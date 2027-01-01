@@ -1,6 +1,6 @@
 # Baseline : détection de changements urbains
 
-Partie du membre 1 (Insaf Fergani) du projet **Urban Change Detection**. L'objectif est de détecter les nouveaux bâtiments à partir de deux images d'une même zone (avant et après) et de fournir une référence pour les modèles Siamese CNN et Siamese U-Net.
+L'objectif est de détecter les nouveaux bâtiments à partir de deux images d'une même zone (avant et après) et de fournir une référence pour les modèles Siamese CNN et Siamese U-Net.
 
 ## Fichiers
 

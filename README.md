@@ -12,7 +12,7 @@ Projet Deep Learning 2026–2027, Big Data et Intelligence Artificielle, ENSA T�
 
 ![Page d'accueil de l'interface UrbanVision AI](images/interface_accueil.png)
 
-![Exploration : comparateur avant/après et localisation](images/interface_exploration.png)
+
 
 ---
 

@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+models/weights/unet_meilleur.pt

@@ -1,0 +1,27 @@
+{
+  "Original Baseline": {
+    "threshold": 50,
+    "kernel_size": 1
+  },
+  "Optimized Baseline": {
+    "threshold": 105,
+    "kernel_size": 1
+  },
+  "Improved Baseline": {
+    "threshold": 75,
+    "kernel_size": 3
+  },
+  "Illumination Normalized Baseline": {
+    "threshold": 93,
+    "kernel_size": 1
+  },
+  "Optimized Combined Baseline": {
+    "threshold": 55,
+    "kernel_size": 5
+  },
+  "Multi-scale Feature Gradient Boosting": {
+    "threshold": 0.7,
+    "kernel_size": 5,
+    "scale": 2
+  }
+}

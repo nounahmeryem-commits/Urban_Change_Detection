@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UrbanVision AI — Laboratoire d'analyse urbaine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <a class="brand" href="#explorer"><span class="logo"><span></span><span></span><span></span><span></span></span><div>UrbanVision<span class="brand-ai"> AI</span><small>URBAN CHANGE DETECTION</small></div></a>
+  <div class="workspace"><div class="workspace-mark">U</div><div><b>Projet LEVIR-CD</b><small>ENSA Tétouan · BDIA</small></div></div>
+  <div class="nav-label">ESPACE DE TRAVAIL</div>
+  <nav aria-label="Navigation principale">
+    <a href="#explorer" data-page="explorer" class="nav-link active"><span class="nav-icon">◉</span> Explorer la Terre</a>
+    <a href="#analyse" data-page="analyse" class="nav-link"><span class="nav-icon">⊞</span> Laboratoire d’analyse</a>
+    <a href="#modeles" data-page="modeles" class="nav-link"><span class="nav-icon">▥</span> Comparaison des modèles</a>
+    <a href="#loss" data-page="loss" class="nav-link"><span class="nav-icon">∿</span> Fonctions de perte</a>
+    <a href="#nlcd" data-page="nlcd" class="nav-link"><span class="nav-icon">◎</span> Analyse territoriale</a>
+    <a href="#projet" data-page="projet" class="nav-link"><span class="nav-icon">◇</span> Méthodologie</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="source-note"><span class="status-dot"></span><div><b>Données du projet</b><small>Résultats archivés du dépôt</small></div></div><a class="repo-link" href="https://github.com/nounahmeryem-commits/Urban_Change_Detection" target="_blank" rel="noopener">Consulter le dépôt GitHub</a></div>
+</aside>
+<div class="main">
+<header class="topbar"><button class="mobile-toggle" id="mobileToggle" aria-label="Ouvrir le menu">☰</button><span class="crumb">UrbanVision AI <span>/</span> <b id="crumb">Explorer la Terre</b></span><span class="top-meta"><span class="status-dot"></span> LEVIR-CD <span class="sep"></span> <span>Recherche &amp; IA</span></span></header>
+<main>
+<section class="page" id="page-explorer">
+  <div class="explore-heading"><div><div class="eyebrow">URBANVISION AI · OBSERVATOIRE URBAIN</div><h1>Un monde<br>en <em>transformation.</em></h1><p>Explorez le territoire, comparez les époques et mesurez les changements à partir des résultats de notre recherche.</p></div><a class="secondary" href="#analyse">Ouvrir le laboratoire</a></div>
+  <div class="orbit-layout">
+    <div class="orbit-card" id="globeStage">
+      <div class="orbit-top"><div><span class="orbit-dot"></span> Globe interactif</div><button class="orbit-control" id="globeReset" title="Réinitialiser le globe" aria-label="Réinitialiser le globe">⟲</button></div>
+      <canvas id="earthCanvas" tabindex="0" aria-label="Globe terrestre interactif. Utilisez les flèches pour tourner et plus ou moins pour zoomer."></canvas>
+      <div id="mapFallback" hidden><img src="assets/world-land.png" alt="Carte mondiale des continents"><span>Vue cartographique de secours</span></div>
+      <button class="orbit-marker" id="austinPin" aria-label="Explorer le nord d’Austin"><span></span><strong>Austin</strong></button>
+      <div class="orbit-controls"><button class="orbit-control" id="globeIn" aria-label="Zoom avant">+</button><button class="orbit-control" id="globeOut" aria-label="Zoom arrière">−</button></div>
+      <div class="orbit-bottom"><div><strong id="globeCoords">30,50° N · 97,69° O</strong><small id="globeScale">Vue globale</small></div><span>Glisser pour tourner<br>Défiler pour zoomer</span></div>
+      <div class="orbit-attribution">Fond cartographique : Natural Earth / QGIS</div>
+    </div>
+    <aside class="orbit-panel card">
+      <div class="eyebrow">CHOISIR UNE ZONE</div><h2>Explorer un lieu</h2>
+      <form id="geoSearch" class="geo-search"><label for="geoQuery">Zone du projet ou coordonnées GPS</label><div class="geo-field"><input id="geoQuery" placeholder="Austin ou 30.495, -97.69" autocomplete="off" required><button type="submit" aria-label="Localiser">⌕</button></div></form>
+      <p id="geoStatus" class="footnote" role="status">Les archives géoréférencées couvrent le nord d’Austin. Une adresse quelconque nécessite une source de géocodage.</p>
+      <button class="study-card" id="austinFocus"><div class="study-icon">◎</div><div><strong>Nord Austin, Texas</strong><small>Étude NLCD · 2011–2021</small></div><span class="study-action">Localiser</span></button>
+      <div class="orbit-selected"><div class="eyebrow" id="geoEyebrow">ZONE D'ÉTUDE DISPONIBLE</div><h3 id="geoName">Nord Austin</h3><p id="geoDesc">Analyse de l'occupation du sol sur une décennie. Données Annual NLCD à 30 m de résolution.</p>
+       <div class="orbit-kpis" id="geoKpis"><div><small>Changement total</small><strong id="orbitChange">—</strong></div><div><small>Gain net urbanisé</small><strong id="orbitGain">—</strong></div></div>
+       <a class="primary orbit-primary" id="geoReport" href="#nlcd">Voir le bilan territorial</a>
+       <a class="text-link" id="geoMap" href="https://www.openstreetmap.org/?mlat=30.495&mlon=-97.69#map=13/30.495/-97.69" target="_blank" rel="noopener">Ouvrir la carte détaillée</a>
+      </div>
+    </aside>
+  </div>
+  <div class="explore-lower">
+    <article class="card explore-demo">
+      <div class="demo-pair"><img src="assets/test_100-t1.png" alt="Image T1 LEVIR-CD"><img src="assets/test_100-t2.png" alt="Image T2 LEVIR-CD"><span class="demo-before">T1</span><span class="demo-after">T2</span></div>
+      <div><div class="eyebrow">DÉTECTION PAR IA</div><h2>Le laboratoire avant / après</h2><p>Explorez les extraits LEVIR-CD, leurs masques archivés et vos propres images alignées. Ces extraits ne sont pas localisés sur le globe.</p><a class="secondary" href="#analyse">Comparer les images</a></div>
+    </article>
+    <article class="card explore-performance"><div class="eyebrow">RÉSULTATS SUR LE TEST LEVIR-CD</div><h2>Quatre méthodes comparées</h2><div class="score-highlight"><strong id="homeF1">—</strong><span>F1-score<br>Siamese U-Net V2 (Dice)</span></div><a class="text-link" href="#modeles">Explorer les métriques et les erreurs</a></article>
+  </div>
+</section>
+<section class="page" id="page-analyse" hidden>
+  <div class="page-heading"><div><div class="eyebrow">ANALYSE MULTITEMPORELLE</div><h1>Observez le changement.<br><span>Comprenez la ville.</span></h1><p>Comparez deux images satellites et localisez les transformations urbaines.</p></div><button class="secondary export" id="exportReport">Exporter l’analyse <span>↓</span></button></div>
+  <div class="lab-grid">
+    <div class="card controls">
+      <div class="card-title"><div><h2>Configuration</h2><p>Scène et méthode de détection</p></div><span class="iconbox">⌘</span></div>
+      <label for="scene">Image à analyser</label>
+      <select id="scene"><option value="test_100">Test 100 · Lotissement</option><option value="test_10">Test 10 · Quartier</option><option value="test_1">Test 1 · Zone résidentielle</option><option value="cnn_patch">Patch CNN · Bâtiments</option><option value="custom">Importer mes images</option></select>
+      <div class="scene-preview"><img id="thumb1" src="assets/test_100-t1.png" alt="Aperçu image T1"><img id="thumb2" src="assets/test_100-t2.png" alt="Aperçu image T2"></div>
+      <div class="small-note" id="sceneNote">Extrait de figure du notebook LEVIR-CD.</div>
+      <div id="uploadPanel" hidden>
+        <label class="filebox">Image T1 <input id="upload1" type="file" accept="image/*"></label>
+        <label class="filebox">Image T2 <input id="upload2" type="file" accept="image/*"></label>
+        <label class="filebox">Masque de référence (facultatif) <input id="uploadGT" type="file" accept="image/*"></label>
+        <p class="small-note">Images RGB alignées, de mêmes dimensions. Traitement dans votre navigateur.</p>
+      </div>
+      <div class="rule"></div>
+      <label for="method">Méthode de détection</label>
+      <select id="method"><option value="archive">Prédiction archivée</option><option value="raw">Pixel Difference · Original</option><option value="optimized">Pixel Difference · Optimisé</option><option value="combined">Baseline combinée · navigateur</option></select>
+      <p class="small-note" id="methodNote">Prédiction Gradient Boosting issue du notebook exécuté.</p>
+      <div id="params" hidden>
+        <div class="label-row"><label for="threshold">Seuil de différence</label><output id="thresholdVal">55</output></div>
+        <input type="range" id="threshold" min="1" max="255" value="55">
+        <div class="label-row range-label"><span>1 · sensible</span><span>255 · strict</span></div>
+        <div id="kernelWrap"><label for="kernel">Noyau morphologique</label><select id="kernel"><option value="1">1 × 1 · aucun</option><option value="3">3 × 3</option><option selected value="5">5 × 5</option></select></div>
+      </div>
+      <button class="primary" id="run">Lancer l’analyse <span>▶</span></button>
+      <div class="run-status" id="runStatus" role="status">Chargement de la scène…</div>
+      <div class="mini-tip"><b>Conseil</b> Les ombres et variations lumineuses peuvent imiter des changements réels.</div>
+    </div>
+    <div class="card viewer">
+      <div class="viewer-head"><div><h2>Comparateur d'images</h2><p id="viewerSubtitle">LEVIR-CD · Test 100 · Extrait 256 × 256</p></div><div class="viewer-actions"><button id="downloadMask" class="icon-button" title="Télécharger le masque PNG">↓ <span>Masque</span></button></div></div>
+      <div class="view-tabs" id="viewTabs"><button class="selected" data-view="compare">Avant / Après</button><button data-view="overlay">Superposition</button><button data-view="mask">Prédiction</button><button data-view="gt">Vérité terrain</button><button data-view="errors">Erreurs</button></div>
+      <div class="image-frame">
+        <div id="imageStage" class="image-stage">
+          <img src="assets/test_100-t1.png" id="beforeImg" alt="Image satellite T1">
+          <img src="assets/test_100-t2.png" id="afterImg" alt="Image satellite T2" class="image-after">
+          <canvas id="displayCanvas" aria-label="Carte des changements" hidden></canvas>
+          <div class="scan-label left" id="leftScan">T1 · AVANT</div><div class="scan-label right" id="rightScan">T2 · APRÈS</div>
+          <div id="splitLine" class="split-line"><span>‹ ›</span></div>
+        </div>
+        <div class="image-footer"><span><span class="legend-dot orange"></span><span id="imageLegend">Glissez pour comparer les deux dates</span></span><span id="dimensionLabel">256 × 256 px</span></div>
+      </div>
+      <div id="sliderRow" class="image-slider"><span>T1</span><input type="range" id="split" min="0" max="100" value="50" aria-label="Position du comparateur"><span>T2</span></div>
+      <div id="overlayRow" class="image-slider" hidden><span>Opacité</span><input type="range" id="opacity" min="10" max="100" value="65" aria-label="Opacité du masque"><span id="opacityVal">65%</span></div>
+      <div class="metric-grid" id="localMetrics"><div><small>Pixels détectés</small><strong id="changePct">—</strong><span id="changeCount">—</span></div><div><small>F1-score</small><strong id="f1">—</strong><span>Sur la scène</span></div><div><small>IoU</small><strong id="iou">—</strong><span>Sur la scène</span></div><div><small>Précision</small><strong id="prec">—</strong><span id="recall">Recall —</span></div></div>
+      <p class="footnote" id="metricNote">Les scores de cette vue sont recalculés sur l'extrait affiché ; ils ne remplacent pas les métriques du test original.</p>
+    </div>
+  </div>
+  <div class="section-row"><div><h2>Résultats du projet</h2><p>Comparaison globale sur le test LEVIR-CD</p></div><a href="#modeles" class="text-link">Explorer toutes les métriques</a></div>
+  <div class="summary-cards" id="summaryCards"></div>
+</section>
+<section class="page" id="page-modeles" hidden>
+ <div class="page-heading"><div><div class="eyebrow">ÉVALUATION QUANTITATIVE</div><h1>Comparer les modèles</h1><p>Mesures test archivées · 128 scènes LEVIR-CD · 134 217 728 pixels</p></div><a class="secondary" href="assets/model_comparison.csv" download>Exporter CSV ↓</a></div>
+ <div class="dashboard-metrics" id="modelKPIs"></div>
+ <div class="card block"><div class="card-title"><div><h2>Performance globale</h2><p>Sélectionnez une métrique pour explorer les résultats.</p></div><select id="modelMetric" aria-label="Métrique"><option>F1-score</option><option>IoU</option><option>Precision</option><option>Recall</option><option>Accuracy</option></select></div><div id="modelBars" class="bar-chart"></div><div class="table-wrap" id="modelsTable"></div><p class="footnote">Les protocoles d'entraînement ne sont pas identiques. La baseline classique et le Gradient Boosting ont un statut exploratoire. Dice a été retenue sur la validation, pas sur le test.</p></div>
+ <div class="two-cols"><div class="card block"><div class="card-title"><div><h2>Matrice de confusion</h2><p>Pixels test, issus des effectifs archivés</p></div></div><select id="confModel" aria-label="Modèle pour matrice"></select><div class="confusion" id="confusion"></div></div><div class="card block"><h2>Surfaces nominales</h2><p class="muted">Résolution nominale : 0,5 m / pixel</p><div id="areaBars" class="bar-chart compact"></div><p class="footnote">Surfaces des scènes test, non géoréférencées. La compensation FP/FN est possible.</p></div></div>
+ <div class="card block"><div class="card-title"><div><h2>Comparaison par scène</h2><p>128 scènes archivées · 4 scènes avec les quatre méthodes</p></div><select id="sceneMetric"><option value="F1-score">F1-score</option><option value="IoU">IoU</option><option value="Predicted_area_m2">Surface prédite</option></select></div><select id="benchmarkScene" aria-label="Scène"></select><div id="sceneBars" class="bar-chart"></div><p class="footnote" id="sceneCoverage"></p><a class="text-link" href="assets/selected_scenes_comparison.csv" download>Télécharger les quatre scènes communes</a></div>
+</section>
+<section class="page" id="page-loss" hidden>
+ <div class="page-heading"><div><div class="eyebrow">EXPÉRIMENTATIONS U-NET V2</div><h1>Fonctions de perte</h1><p>Analyse comparative des quatre stratégies d'optimisation.</p></div><a class="secondary" href="assets/loss_comparison.csv" download>Exporter CSV ↓</a></div>
+ <div class="card block"><div class="card-title"><div><h2>Comparaison des losses</h2><p>Choix de Dice selon le F1 de validation.</p></div><div class="segmented" id="lossSplit"><button class="selected" data-split="val">Validation</button><button data-split="test">Test</button></div></div><div id="lossBars" class="bar-chart"></div><div class="table-wrap" id="lossTable"></div><p class="footnote">BCE + Dice a un F1 test légèrement supérieur ; Dice est la configuration retenue dans la comparaison finale après sélection sur validation.</p></div>
+ <div class="info-grid"><article class="card block"><span class="method-symbol">BCE</span><h2>Binary Cross-Entropy</h2><p>Évalue la probabilité prédite pour chaque pixel.</p></article><article class="card block"><span class="method-symbol">wBCE</span><h2>Weighted BCE</h2><p>Pondère la classe changement pour traiter le déséquilibre.</p></article><article class="card block"><span class="method-symbol">Dice</span><h2>Dice Loss</h2><p>Maximise le recouvrement entre masque prédit et annoté.</p></article><article class="card block"><span class="method-symbol">+</span><h2>BCE + Dice</h2><p>Combine classification par pixel et recouvrement des régions.</p></article></div>
+</section>
+<section class="page" id="page-nlcd" hidden>
+ <div class="page-heading"><div><div class="eyebrow">ANNUAL NLCD · 2011–2021</div><h1>Analyse territoriale</h1><p>Nord Austin, Texas · Étude indépendante des changements d'occupation du sol.</p></div><a class="secondary" href="assets/nlcd_results.csv" download>Exporter NLCD ↓</a></div>
+ <div class="dashboard-metrics" id="nlcdKPIs"></div>
+ <div class="two-cols"><div class="card block"><h2>Évolution des surfaces urbanisées</h2><p class="muted">Classes développées 21 à 24 · hectares</p><div class="bar-chart" id="nlcdArea"></div><div class="nlcd-net">Gain net <strong id="nlcdNet"></strong></div></div><div class="card block"><h2>Nature des changements</h2><p class="muted">Répartition des 25 305 pixels modifiés</p><div id="nlcdTypes" class="bar-chart"></div></div></div>
+ <div class="card block geography"><div><div class="eyebrow">PÉRIMÈTRE D'ÉTUDE</div><h2>Nord Austin, Texas</h2><p>Annual NLCD CONUS Land Cover, résolution 30 m. Coordonnées WGS84 : 30,44–30,55° N · 97,76–97,62° O.</p><a class="text-link" href="https://www.openstreetmap.org/?mlat=30.495&mlon=-97.69#map=12/30.495/-97.69" target="_blank" rel="noopener">Localiser la zone</a></div><div class="geography-details"><div><small>Projection</small><b>EPSG:5070</b></div><div><small>Pixels valides</small><b>189 280</b></div><div><small>Images</small><b>2011 &amp; 2021</b></div><div><small>Résolution</small><b>30 m</b></div></div></div>
+ <div class="callout"><b>Interprétation</b> L'analyse NLCD contextualise l'expansion urbaine à une autre résolution. La correspondance géographique avec les scènes LEVIR-CD n'est pas établie : ce n'est pas une validation des prédictions des réseaux.</div>
+</section>
+<section class="page" id="page-projet" hidden>
+ <div class="page-heading"><div><div class="eyebrow">URBAN CHANGE DETECTION</div><h1>Du pixel au territoire</h1><p>Le pipeline de recherche développé par l'équipe BDIA à l'ENSA Tétouan.</p></div><a class="secondary" href="https://github.com/nounahmeryem-commits/Urban_Change_Detection" target="_blank" rel="noopener">Ouvrir GitHub</a></div>
+ <div class="dashboard-metrics" id="datasetKPIs"></div>
+ <div class="pipeline" id="pipeline"></div>
+ <div class="card block"><h2>Ce que permet cette interface</h2><p class="muted">Les résultats comparatifs, matrices de confusion, scènes et statistiques NLCD proviennent du dépôt. Les images de démonstration sont des extraits de figures de notebooks, redimensionnés à 256 × 256. La détection Pixel Difference fonctionne en direct côté navigateur. Les résultats de Gradient Boosting et Siamese CNN affichés dans le laboratoire sont archivés, et les données U-Net sont évaluées via les CSV officiels du projet. Pour exécuter les poids PyTorch (CNN et U-Net), ouvrir <a href="analyse.html">Analyse IA</a> depuis le serveur Python.</p><p class="muted">Pour la baseline combinée, conversion RGB–Lab et morphologie côté navigateur : de petites différences d'arrondi par rapport à OpenCV sont possibles.</p></div>
+</section>
+</main>
+<footer>UrbanVision AI · Projet académique ENSA Tétouan <span>Source : Urban_Change_Detection · GitHub</span></footer>
+</div>
+</div>
+<script src="app.js"></script>
+<script src="globe.js"></script>
+</body></html>
